@@ -835,7 +835,7 @@ input {
 /* ── 5. LƯỚI KHỐI LỚP (GRADE GRID & CARDS) ───────────────────────────────── */
 .grade-grid {
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(108px, 1fr));
   gap: 10px;
   align-items: start;
 }
@@ -1100,11 +1100,6 @@ html[data-cap="2"] .file-link {
     gap: 20px;
     padding: 20px 22px;
   }
-
-  .grade-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 10px;
-  }
 }
 
 /* Tablet (<= 850px) */
@@ -1136,16 +1131,6 @@ html[data-cap="2"] .file-link {
 
   .telex-grid-7 {
     grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .grade-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-  }
-
-  html[data-cap="1"] .grade-grid,
-  html[data-cap="2"] .grade-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -1428,7 +1413,7 @@ html[data-cap="2"] .file-link {
       </div>
     </section>
 
-    <section class="midterm-review" aria-labelledby="midterm-title">
+    <section class="midterm-review" aria-labelledby="midterm-title" hidden>
       <div class="midterm-heading">
         <h2 id="midterm-title" class="midterm-title">
           <span class="midterm-title-icon" aria-hidden="true">📚</span>
