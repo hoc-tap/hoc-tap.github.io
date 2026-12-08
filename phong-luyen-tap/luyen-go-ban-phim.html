@@ -43,7 +43,7 @@ ol{margin:0;padding-left:20px;font-size:13px;line-height:1.55;color:var(--mu)}ol
 .fg.on{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(1.06)}
 .ch.sp{opacity:.5}.ch.p{background:#22d3ee66}.tl{color:var(--ac);margin-left:6px}
 .k{border-radius:10px;height:48px;box-shadow:0 3px 0 #0000004d;background:linear-gradient(180deg,color-mix(in srgb,var(--c,#5b6a95) 16%,var(--ky)),var(--ky))}.k.m{background:var(--ky)}.k.ok,.k.bad{transform:translateY(2px);box-shadow:none}
-@media(max-width:1100px){#app{grid-template-columns:1fr}.col:nth-child(2){order:-1}}
+@media(max-width:700px){#app{grid-template-columns:1fr}.col:nth-child(2){order:-1}}
 html,body{height:100%}body{overflow:hidden}
 #app{height:100dvh;max-width:none;padding:10px;gap:10px;grid-template-rows:minmax(0,1fr)}
 .col{gap:10px;min-height:0}.col>.cd{padding:12px;flex:0 0 auto}.col>.cd:last-child{flex:1 1 auto;min-height:0;overflow:auto}main.col>.cd:last-child{overflow:hidden}
@@ -59,7 +59,7 @@ html,body{height:100%}body{overflow:hidden}
 .col>#hcl,.col>#hcr{flex:0 0 auto;overflow:visible;margin-top:auto}#rul{flex:1 1 auto;min-height:0;overflow:auto}
 aside.col{overflow-y:auto;overflow-x:hidden}
 @media(max-height:760px){.md{padding:6px 10px;margin-bottom:4px;font-size:12px}.brand .lg{width:38px;height:38px}}
-@media(max-width:1100px){body{overflow:auto}#app{height:auto}.col>.cd:last-child{overflow:visible}#tp{min-height:300px}#arena{height:360px;flex:none}}
+@media(max-width:700px){body{overflow:auto}#app{height:auto}.col>.cd:last-child{overflow:visible}#tp{min-height:300px}#arena{height:360px;flex:none}}
 @keyframes sway{0%,100%{transform:translateY(0) scaleY(1.06)}50%{transform:translateY(-12px) scaleY(1.06)}}
 @keyframes tap{0%{transform:translateY(0)}40%{transform:translateY(10px) scaleY(.95)}100%{transform:translateY(0)}}
 @keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
@@ -96,7 +96,7 @@ aside.col{overflow-y:auto;overflow-x:hidden}
 #hint.bd{font-size:15px;font-weight:700;color:var(--er)}#hint.bd b{color:var(--er)}
 #ti.er{border-color:#ef4444;box-shadow:0 0 0 3px #ef444455}
 </style><style>
-#app{grid-template-columns:220px minmax(0,1fr) 46px}
+#app{grid-template-columns:176px minmax(0,1fr) 60px}
 *{scrollbar-width:thin;scrollbar-color:#64748b88 transparent}::-webkit-scrollbar{width:5px;height:5px}::-webkit-scrollbar-thumb{background:#64748b88;border-radius:5px}::-webkit-scrollbar-track{background:transparent}
 aside.col:first-child .md{padding:6px 10px;margin-bottom:4px;font-size:12px}aside.col:first-child .md small{display:none}
 aside.col:last-child,aside.col:last-child .cd{overflow:visible!important}aside.col:last-child{gap:6px}aside.col:last-child .cd{padding:5px;flex:none!important}
@@ -105,11 +105,11 @@ aside.col:last-child,aside.col:last-child .cd{overflow:visible!important}aside.c
 [data-tip]:hover:after{content:attr(data-tip);position:absolute;right:calc(100% + 10px);top:50%;transform:translateY(-50%);white-space:pre-line;width:max-content;max-width:260px;background:#0f172a;color:#fff;border:1px solid #334155;padding:5px 10px;border-radius:8px;font:600 12px/1.4 system-ui;text-align:left;z-index:60;pointer-events:none;letter-spacing:0;text-transform:none}
 .tx div{display:flex;justify-content:space-between;font:700 10px/15px system-ui;padding:0 3px;color:var(--tx);cursor:help}.tx b{color:var(--ac)}
 .ri{text-align:center;font-size:18px;cursor:help}
-.fr{margin-bottom:3px;cursor:help}.fr div:first-child span:first-child{display:none}.fr div:first-child{justify-content:center;font-size:9px}.fb{height:4px;margin-top:2px}
+.fr{margin-bottom:3px;cursor:help}.fr div:first-child{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-size:8px;line-height:10px;text-align:center}.fr div:first-child span:first-child{display:block!important;font-size:7px;line-height:9px;white-space:nowrap}.fr div:first-child span:last-child{display:block!important;font-size:8px;line-height:9px;white-space:nowrap}.fb{height:4px;margin-top:2px}
 #ip .pt{margin:0 0 6px}#ip .pt:before{display:none}#ip #hint{margin:0;font-size:14px;color:var(--tx);white-space:normal}
 #ti{height:clamp(64px,12vh,110px)}#kp{padding:8px}
 :root{--kk:#1a2542;--kt:#e6ebff;--kbd:#8fa3d8;--km:#2a3a66}:root[data-theme="light"]{--kk:#f5f6fb;--kt:#111;--kbd:#111;--km:#d9d9d9}
-@media(max-width:1100px){#app{grid-template-columns:1fr}}
+@media(max-width:700px){#app{grid-template-columns:1fr}}
 .tbm{display:inline-block;background:#1f2937;color:#d1d5db;border-radius:6px;padding:1px 8px;font-size:12px}.tbm b{color:#fff;background:#2563eb;padding:0 5px;border-radius:3px;margin:0 3px}
 .scb{text-align:center;font:800 clamp(36px,9vh,80px)/1.1 system-ui;color:var(--tx)}.scb small{display:block;font-size:.3em;font-weight:600;color:var(--mu);line-height:1.5}
 .kb{--kh:clamp(30px,5.6vh,54px);padding-bottom:clamp(40px,8vh,72px);gap:5px;width:min(100%,calc(var(--kh)*17 + 70px));margin:0 auto}.kr{gap:5px}.kb .k{height:var(--kh)}
@@ -136,7 +136,14 @@ aside.col:last-child,aside.col:last-child .cd{overflow:visible!important}aside.c
 #ph{padding:14px 22px;font:800 20px/1.3 system-ui;color:#fff}#pb{padding:16px 22px 4px;font-size:16px;line-height:1.6}#pb .sub{color:var(--mu);font-size:15px;margin-bottom:10px}
 #pb ol{margin:0;padding-left:22px;font-size:16px;line-height:1.6;color:var(--tx)}#pb li{margin-bottom:10px}#pb .tbm{display:block;width:max-content;margin-top:6px}
 #pf{display:flex;gap:10px;padding:12px 22px 20px;flex-wrap:wrap}#pf .bt{flex:1;min-width:150px;padding:12px;font-size:14px}
-.hb{stroke-width:1.5}.hp{opacity:.55}.hj{opacity:.4}.hs2{opacity:.18}.hnl{fill:#fff1}</style></head><body>
+.hb{stroke-width:1.5}.hp{opacity:.55}.hj{opacity:.4}.hs2{opacity:.18}.hnl{fill:#fff1}
+#hs{opacity:.55}
+.scx{position:relative}
+.telex-guide{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 8px;margin:6px 10px 0;font-size:11px;line-height:16px;font-weight:700}
+.telex-guide>div{display:flex;align-items:center;gap:3px;white-space:nowrap;color:var(--tx);cursor:help}.telex-guide b{display:inline-grid;place-items:center;min-width:20px;height:18px;padding:0 3px;border-radius:5px;background:var(--ky);color:var(--ac);border:1px solid var(--bd);font-size:11px}.telex-guide strong{color:var(--mu);white-space:nowrap}
+@media(min-width:701px){.telex-guide{position:absolute;left:0;right:0;bottom:2px;z-index:3;margin:0;padding:0 8px;flex-wrap:nowrap;gap:0 clamp(2px,.4vw,5px);font-size:clamp(7px,.78vw,10px);line-height:14px;white-space:nowrap}.telex-guide>div{flex:0 0 auto;gap:2px}.telex-guide b{display:inline;min-width:0;height:auto;padding:0;border:0;border-radius:0;background:none;font:inherit;color:var(--ac)}}
+@media(min-width:701px){aside.col:first-child .brand{gap:8px}aside.col:first-child .brand .lg{width:38px;height:38px;font-size:19px}aside.col:first-child .brand b{font-size:12px;letter-spacing:0;white-space:normal!important}aside.col:first-child .brand span{font-size:10px;white-space:normal!important}aside.col:first-child .pt{font-size:10px;letter-spacing:.08em}aside.col:first-child .ctl{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}aside.col:first-child .ctl .bt{padding:7px 2px;font-size:10px;white-space:nowrap}aside.col:first-child #br{grid-column:1/-1}}
+@media(min-width:1101px){#app{grid-template-columns:176px minmax(0,1fr) 70px}.sx span,.sx b,.brand span,.brand b,.scb small{white-space:nowrap}.sx{min-width:0}.sx b{overflow:hidden;text-overflow:clip}}</style></head><body>
 <div id="app">
 <aside class="col">
  <div class="cd brand"><div class="lg">⌨️</div><div><b>GÕ PHÍM BÁ KHÍ</b><span>Thiết kế bởi Thầy Minh</span><span id="pn" title="Bấm để đổi tên" style="display:block;color:var(--ac);font-weight:700;cursor:pointer"></span></div></div>
@@ -154,11 +161,14 @@ aside.col:last-child,aside.col:last-child .cd{overflow:visible!important}aside.c
   <div class="sg" style="grid-template-columns:repeat(4,1fr);margin-bottom:10px"><div class="sx"><span>Điểm</span><b id="gs">0</b></div><div class="sx"><span>Mạng</span><b id="gl" style="font-size:18px;line-height:36px">❤️</b></div><div class="sx"><span>Cấp độ</span><b id="gv">1</b></div><div class="sx"><span>Kỷ lục</span><b id="gb">0</b></div></div>
   <div id="arena"><div id="gov"></div></div></div>
  <div class="cd" id="ip" style="--c:var(--ac2)"><h4 class="pt"><em id="hint"></em></h4><textarea id="ti" placeholder="Bấm vào đây rồi gõ theo đoạn văn phía trên…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea></div>
- <div class="cd" id="kp" style="--c:#f59e0b"><div class="scx"><div class="kb" id="kb"></div></div></div>
+ <div class="cd" id="kp" style="--c:#f59e0b"><div class="scx"><div class="kb" id="kb"></div>
+  <div class="telex-guide">
+   <strong>Cách gõ Telex:</strong>
+   <div data-tip="Gõ aa để tạo chữ â"><b>aa</b><span>→ â</span></div><div data-tip="Gõ ee để tạo chữ ê"><b>ee</b><span>→ ê</span></div><div data-tip="Gõ oo để tạo chữ ô"><b>oo</b><span>→ ô</span></div><div data-tip="Gõ aw để tạo chữ ă"><b>aw</b><span>→ ă</span></div><div data-tip="Gõ ow để tạo chữ ơ"><b>ow</b><span>→ ơ</span></div><div data-tip="Gõ uw để tạo chữ ư"><b>uw</b><span>→ ư</span></div><div data-tip="Gõ dd để tạo chữ đ"><b>dd</b><span>→ đ</span></div><div data-tip="Gõ s sau nguyên âm để thêm dấu sắc"><b>s</b><span>→ dấu sắc</span></div><div data-tip="Gõ f sau nguyên âm để thêm dấu huyền"><b>f</b><span>→ dấu huyền</span></div><div data-tip="Gõ r sau nguyên âm để thêm dấu hỏi"><b>r</b><span>→ dấu hỏi</span></div><div data-tip="Gõ x sau nguyên âm để thêm dấu ngã"><b>x</b><span>→ dấu ngã</span></div><div data-tip="Gõ j sau nguyên âm để thêm dấu nặng"><b>j</b><span>→ dấu nặng</span></div>
+  </div></div></div>
 </main>
 <aside class="col">
  <div class="cd rs"><div class="tg"><button id="bth" data-tip="Chế độ Sáng / Tối"><span>🌓</span></button><button id="bfs" data-tip="Toàn màn hình"><span>⛶</span></button><button id="bsn" data-tip="Bật / tắt âm thanh"><span>🔊</span></button></div></div>
- <div class="cd rs tx"><div data-tip="AA → Â"><b>Â</b>AA</div><div data-tip="EE → Ê"><b>Ê</b>EE</div><div data-tip="OO → Ô"><b>Ô</b>OO</div><div data-tip="AW → Ă"><b>Ă</b>AW</div><div data-tip="OW → Ơ"><b>Ơ</b>OW</div><div data-tip="UW → Ư"><b>Ư</b>UW</div><div data-tip="DD → Đ"><b>Đ</b>DD</div><div data-tip="S → dấu sắc"><b>´</b>S</div><div data-tip="F → dấu huyền"><b>`</b>F</div><div data-tip="R → dấu hỏi"><b>?</b>R</div><div data-tip="X → dấu ngã"><b>~</b>X</div><div data-tip="J → dấu nặng"><b>.</b>J</div></div>
  <div class="cd rs" style="--c:#f43f8e"><div id="fgs"></div></div>
  <div class="cd rs"><div class="ri" data-tip="Quy tắc đặt ngón tay&#10;- Hai ngón trỏ đặt lên F và J&#10;- Gõ xong đưa ngón về hàng ASDF JKL;&#10;- Shift, Ctrl: đè giữ trước, rồi mới gõ phím&#10;- Gõ tiếng Việt: bật UNIKEY (chữ V ở taskbar)&#10;- Gõ sai thì nhấn Backspace">📖</div></div>
 </aside></div>
@@ -272,6 +282,7 @@ function load(same){if(MD[S.m].sc)return scNext(1);if(MD[S.m].game)return gReset
  S.tx.split(' ').forEach((w,wi,a)=>{const d=document.createElement('span');d.className='wd';[...w+(wi<a.length-1?' ':'')].forEach(c=>{const s=document.createElement('span');s.className='ch'+(c==' '?' sp':'');s.textContent=c==' '?'\u00a0':c;d.append(s);S.sp.push(s)});tb.append(d,document.createElement('wbr'))});
  S.sp[0].classList.add('c');$('#po').classList.remove('on');$('#ro').classList.remove('on');$('#bp').textContent='⏸ Tạm dừng';hl();draw()}
 const TK=c=>[...c.normalize('NFD')].some(m=>TONE[m]);
+function telexRaw(word){const base=[],tones=[];for(const c of word){const keys=seq(c);keys.forEach((key,i)=>(TK(c)&&i==keys.length-1?tones:base).push(key))}return base.concat(tones).join('')}
 function cmp(ty,tw,sp){
  if(ty[0]=='ư'&&tw[0]=='w')ty='w'+ty.slice(1);
  const E=[],A=[...tw];A.forEach((ch,ci)=>{const q=seq(ch),t=TK(ch);q.forEach((k,x)=>E.push({k,ci,t:t&&x==q.length-1}))});
@@ -282,11 +293,10 @@ function cmp(ty,tw,sp){
 /* Đọc chữ đã gõ trong ô nhập ẩn: Unikey bật (đã ra "ấ") hay tắt (còn "aas") đều quy về cùng chuỗi phím */
 function popX(el){if(!el)return;const r=el.getBoundingClientRect(),x=document.createElement('div');x.className='xp';x.textContent='✕';x.style.left=r.left+r.width/2+'px';x.style.top=r.top+'px';document.body.append(x);setTimeout(()=>x.remove(),720)}
 function fingerFx(f,cls){HD.fx(f,cls)}
-function sync(fk){if(!S.run||S.pa)return;const U=ti.value.replace(/[\r\n]/g,'').normalize('NFC'),uw=U.split(' '),tw=S.tx.split(' ');
+function sync(fk){if(!S.run||S.pa)return;const U=ti.value.replace(/[\r\n]/g,'').normalize('NFC'),uw=U.split(' '),tw=S.tx.split(' ');if(viInputWarning(uw,tw))return;
  if(U&&!S.t0)S.t0=Date.now();ti.scrollTop=ti.scrollHeight;
  const fi=FM[BASE(S.ks[S.j]||'f')]??4;let i=0,M=0,bad=uw.length>tw.length,j=0;
  for(let w=0;w<tw.length&&w<uw.length;w++){const r=cmp(uw[w]+(w<uw.length-1?' ':''),tw[w],w<tw.length-1);i+=r.d;M+=r.n;if(r.bad)bad=true;if(r.d<r.nc||r.bad){j=r.j;break}}
- if(S.m==2&&!bad&&uw.some((x,w)=>w<tw.length&&x.length>tw[w].length)){pop('vi');return load(1)}
  if(M>S.mx){const d=M-S.mx;S.ok+=d;S.h[fi]+=d;S.mx=M}
  const nb=bad&&!S.bd;if(nb)errPop(U,uw,tw);if(nb){S.er++;S.e[fi]++;S.h[fi]++}S.bd=bad;ti.classList.toggle('er',bad);
  if(nb)S.sk=0;else if(i>S.hw){const a=S.sk;S.sk+=i-S.hw;S.hw=i;praise(a,S.sk,i)}
@@ -360,12 +370,13 @@ const TB=(l,ok)=>'<span class="tbm">Taskbar … <b style="background:'+(ok?'#16a
 PM={vi:['#dc2626','⚠️ Chưa gõ được dấu tiếng Việt','<div class="sub">Máy chưa bật bộ gõ tiếng Việt nên chữ chưa ra dấu (ví dụ ra "ngayf" thay vì "ngày"). Em làm theo các bước sau:</div><ol><li>Nhìn góc dưới bên phải màn hình (thanh <b>Taskbar</b>, cạnh đồng hồ), tìm biểu tượng chữ <b>E</b> hoặc <b>V</b>: '+TB('E')+'</li><li>Nếu đang là chữ <b>E</b>: bấm chuột trái vào chữ đó (hoặc nhấn <b>Ctrl + Shift</b>) để đổi sang chữ <b>V</b>: '+TB('V',1)+'</li><li>Không thấy biểu tượng: mở <b>Unikey</b> (hoặc EVKey) trong menu Start, chọn Bảng mã <b>Unicode</b>, Kiểu gõ <b>Telex</b>.</li><li>Thấy chữ <b>V</b> rồi thì bấm <b>Làm lại bài</b> và gõ lại từ đầu.</li></ol>'],
 en:['#ea580c','⚠️ Đang gõ ra chữ có dấu tiếng Việt','<div class="sub">Bài này là tiếng Anh nên phải gõ không dấu. Em làm theo các bước sau:</div><ol><li>Nhìn góc dưới bên phải màn hình (thanh <b>Taskbar</b>, cạnh đồng hồ), biểu tượng đang là chữ <b>V</b>: '+TB('V')+'</li><li>Bấm chuột trái vào chữ đó (hoặc nhấn <b>Ctrl + Shift</b>) để đổi sang chữ <b>E</b>: '+TB('E',1)+'</li><li>Xóa phần gõ sai bằng <b>Backspace</b>, hoặc bấm <b>Làm lại bài</b> để gõ lại từ đầu.</li></ol>'],
 caps:['#dc2626','⚠️ Đang bật Caps Lock (khóa chữ HOA)','<div class="sub">Chữ gõ ra bị viết hoa toàn bộ nên bị tính là sai. Em làm theo các bước sau:</div><ol><li>Nhìn đèn <b>Caps Lock</b> trên bàn phím: đèn sáng nghĩa là đang bật.</li><li>Dùng ngón út tay trái bấm phím <b>Caps Lock</b> (bên trái phím A) <b>một lần</b> để TẮT.</li><li>Đèn tắt, phím Caps trên màn hình hết nháy đỏ thì bấm <b>Tiếp tục gõ</b>.</li></ol>']};
-let PK='',FB=0;
+let PK='',FB=0,VI_TIP_SHOWN=0;
 function pop(k){if(!$('#pop').hidden&&PK==k)return;PK=k;const m=PM[k];$('#ph').style.background=m[0];$('#ph').textContent=m[1];$('#pb').innerHTML=m[2];$('#pop').hidden=0;if(k!='caps'&&document.fullscreenElement){FB=1;document.exitFullscreen().catch(()=>{})}if(S.run&&!S.pa){S.pa=2;if(S.t0){S.ac+=Date.now()-S.t0;S.t0=0}}}
 function popClose(){$('#pop').hidden=1;if(FB){FB=0;try{document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}}if(S.pa==2)S.pa=0;if(!IN)ti.focus()}
 $('#pk').onclick=popClose;$('#pr').onclick=()=>{popClose();load(1)};$('#pn2').onclick=()=>{popClose();load()};
 const NA=x=>/[^\x00-\x7f]/.test(x),STR=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D');
-function errPop(U,uw,tw){if(S.m!=2&&!MD[S.m].game&&NA(U)&&!NA(S.tx))return pop('en');const w=uw.length-1,t=tw[w];if(S.m==2&&t&&uw[w]&&!NA(uw[w])&&t!=STR(t)&&!t.startsWith(uw[w])&&STR(t).toLowerCase().startsWith(uw[w].toLowerCase()))pop('vi')}
+function errPop(U){if(S.m!=2&&!MD[S.m].game&&NA(U)&&!NA(S.tx))pop('en')}
+function viInputWarning(uw,tw){if(S.m!=2||VI_TIP_SHOWN)return false;const w=uw.length-1,t=tw[w],typed=uw[w];if(!t||!typed||t===STR(t)||NA(typed))return false;if(typed.toLowerCase()!==telexRaw(t).toLowerCase())return false;VI_TIP_SHOWN=1;pop('vi');return true}
 const SC=[['c','Sao chép'],['v','Dán'],['x','Cắt'],['z','Hoàn tác'],['a','Chọn tất cả'],['s','Lưu'],['b','In đậm'],['i','In nghiêng'],['u','Gạch chân'],['f','Tìm kiếm'],['p','In trang'],['y','Làm lại']],SQ={c:SC[0],n:0,e:0};
 function scNext(r){if(r)SQ.n=SQ.e=0;S.run=0;let c;do c=pick(SC);while(c==SQ.c);SQ.c=c;scHl()}
 function scHl(){document.querySelectorAll('.k.next').forEach(x=>x.classList.remove('next'));
