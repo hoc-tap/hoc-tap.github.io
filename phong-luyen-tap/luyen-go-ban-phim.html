@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi"><head><meta charset="utf-8">
+<html lang="vi" data-theme="light"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>GÕ PHÍM BÁ KHÍ Thầy Minh – Luyện gõ 10 ngón</title>
 <style>
@@ -322,7 +322,7 @@ $('#bn').onclick=()=>MD[S.m].game?gReset():load();$('#br').onclick=()=>MD[S.m].g
 $('#bth').onclick=()=>{const d=document.documentElement;d.dataset.theme=d.dataset.theme=='light'?'dark':'light';try{localStorage.setItem('tpt',d.dataset.theme)}catch(e){}};
 $('#bfs').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}};
 $('#bsn').onclick=()=>{snd=!snd;$('#bsn span').textContent=snd?'🔊':'🔇'};
-try{const t=localStorage.getItem('tpt');if(t)document.documentElement.dataset.theme=t}catch(e){}
+try{const t=localStorage.getItem('tpt');document.documentElement.dataset.theme=t==='dark'||t==='light'?t:'light'}catch(e){document.documentElement.dataset.theme='light'}
 const ti=$('#ti'),KC={Backquote:'`',Minus:'-',Equal:'=',BracketLeft:'[',BracketRight:']',Backslash:'\\',Semicolon:';',Quote:"'",Comma:',',Period:'.',Slash:'/',Space:' '};
 document.addEventListener('keydown',e=>{if(!$('#pop').hidden){if(e.key=='Enter'||e.key=='Escape')popClose();if(e.key!='CapsLock')e.preventDefault();return}if(!IN&&MD[S.m].sc){scKey(e);return}if(IN||e.ctrlKey||e.metaKey||e.altKey)return;
  if(e.key=='Shift'){const k=KE[e.location==2?'shr':'shl'];if(k){k.classList.add('ok');setTimeout(()=>k.classList.remove('ok'),120)}return}
