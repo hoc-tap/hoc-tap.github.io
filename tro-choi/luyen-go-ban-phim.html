@@ -298,7 +298,7 @@ function sync(fk){if(!S.run||S.pa)return;const U=ti.value.replace(/[\r\n]/g,'').
  const fi=FM[BASE(S.ks[S.j]||'f')]??4;let i=0,M=0,bad=uw.length>tw.length,j=0;
  for(let w=0;w<tw.length&&w<uw.length;w++){const r=cmp(uw[w]+(w<uw.length-1?' ':''),tw[w],w<tw.length-1);i+=r.d;M+=r.n;if(r.bad)bad=true;if(r.d<r.nc||r.bad){j=r.j;break}}
  if(M>S.mx){const d=M-S.mx;S.ok+=d;S.h[fi]+=d;S.mx=M}
- const nb=bad&&!S.bd;if(nb)errPop(U,uw,tw);if(nb){S.er++;S.e[fi]++;S.h[fi]++}S.bd=bad;ti.classList.toggle('er',bad);
+ const nb=bad&&!S.bd;if(nb)errPop(U);if(nb){S.er++;S.e[fi]++;S.h[fi]++}S.bd=bad;ti.classList.toggle('er',bad);
  if(nb)S.sk=0;else if(i>S.hw){const a=S.sk;S.sk+=i-S.hw;S.hw=i;praise(a,S.sk,i)}
  $('#cb').textContent=S.sk>=3?'🔥 '+S.sk+' liên tiếp':'';
  S.i=i;S.j=j;S.ks=seq(S.tx[i]||' ');
