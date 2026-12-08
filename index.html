@@ -273,6 +273,20 @@ input {
   color: var(--primary);
 }
 
+.btn.keyboard-btn {
+  background: var(--primary-light);
+  border-color: var(--primary-border);
+  color: var(--primary);
+}
+
+.btn.keyboard-btn:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
 .btn.game-btn:hover {
   background: var(--primary);
   border-color: var(--primary);
@@ -1154,7 +1168,8 @@ html[data-cap="2"] .file-link {
     font-size: 0.78rem;
   }
 
-  .game-btn-label {
+  .game-btn-label,
+  .keyboard-btn-label {
     display: none;
   }
 
@@ -1304,6 +1319,11 @@ html[data-cap="2"] .file-link {
 
     <!-- Actions -->
     <nav class="nav-actions" aria-label="Tiện ích">
+      <!-- Keyboard practice -->
+      <a id="keyboard-btn" class="btn keyboard-btn" href="./phong-luyen-tap/luyen-go-ban-phim.html" aria-label="Gõ bàn phím">
+        ⌨️<span class="keyboard-btn-label"> Gõ bàn phím</span>
+      </a>
+
       <!-- Game button → /tro-choi/ -->
       <a id="game-btn" class="btn game-btn" href="./tro-choi/" aria-label="Trò chơi trí tuệ">
         🧠<span class="game-btn-label"> Trò chơi trí tuệ</span>

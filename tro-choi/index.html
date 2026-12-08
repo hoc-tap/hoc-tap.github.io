@@ -182,6 +182,20 @@
       color: var(--primary);
     }
 
+    .btn.keyboard-btn {
+      background: var(--primary-light);
+      border-color: var(--primary-border);
+      color: var(--primary);
+    }
+
+    .btn.keyboard-btn:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+    }
+
     .btn.back-home:hover {
       background: var(--primary);
       border-color: var(--primary);
@@ -597,6 +611,10 @@
     </a>
 
     <div class="topbar-actions">
+      <a class="btn keyboard-btn" href="../phong-luyen-tap/luyen-go-ban-phim.html" aria-label="Gõ bàn phím">
+        ⌨️ Gõ bàn phím
+      </a>
+
       <!-- Dark / Light mode toggle -->
       <button id="theme-btn" class="btn icon-btn" type="button" aria-label="Chuyển chế độ tối/sáng" title="Sáng / Tối">
         <svg id="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
