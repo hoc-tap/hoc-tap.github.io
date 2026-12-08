@@ -95,15 +95,56 @@ aside.col{overflow-y:auto;overflow-x:hidden}
 #ti:focus{border-color:#2563eb;box-shadow:0 0 0 3px #2563eb33}#ti::placeholder{color:#94a3b8}
 #hint.bd{font-size:15px;font-weight:700;color:var(--er)}#hint.bd b{color:var(--er)}
 #ti.er{border-color:#ef4444;box-shadow:0 0 0 3px #ef444455}
-</style></head><body>
+</style><style>
+#app{grid-template-columns:220px minmax(0,1fr) 46px}
+*{scrollbar-width:thin;scrollbar-color:#64748b88 transparent}::-webkit-scrollbar{width:5px;height:5px}::-webkit-scrollbar-thumb{background:#64748b88;border-radius:5px}::-webkit-scrollbar-track{background:transparent}
+aside.col:first-child .md{padding:6px 10px;margin-bottom:4px;font-size:12px}aside.col:first-child .md small{display:none}
+aside.col:last-child,aside.col:last-child .cd{overflow:visible!important}aside.col:last-child{gap:6px}aside.col:last-child .cd{padding:5px;flex:none!important}
+.rs .tg{grid-template-columns:1fr;gap:4px}.rs .tg button{padding:6px 0}.rs .tg span{font-size:16px}
+[data-tip]{position:relative}
+[data-tip]:hover:after{content:attr(data-tip);position:absolute;right:calc(100% + 10px);top:50%;transform:translateY(-50%);white-space:pre-line;width:max-content;max-width:260px;background:#0f172a;color:#fff;border:1px solid #334155;padding:5px 10px;border-radius:8px;font:600 12px/1.4 system-ui;text-align:left;z-index:60;pointer-events:none;letter-spacing:0;text-transform:none}
+.tx div{display:flex;justify-content:space-between;font:700 10px/15px system-ui;padding:0 3px;color:var(--tx);cursor:help}.tx b{color:var(--ac)}
+.ri{text-align:center;font-size:18px;cursor:help}
+.fr{margin-bottom:3px;cursor:help}.fr div:first-child span:first-child{display:none}.fr div:first-child{justify-content:center;font-size:9px}.fb{height:4px;margin-top:2px}
+#ip .pt{margin:0 0 6px}#ip .pt:before{display:none}#ip #hint{margin:0;font-size:14px;color:var(--tx);white-space:normal}
+#ti{height:clamp(64px,12vh,110px)}#kp{padding:8px}
+:root{--kk:#1a2542;--kt:#e6ebff;--kbd:#8fa3d8;--km:#2a3a66}:root[data-theme="light"]{--kk:#f5f6fb;--kt:#111;--kbd:#111;--km:#d9d9d9}
+@media(max-width:1100px){#app{grid-template-columns:1fr}}
+.tbm{display:inline-block;background:#1f2937;color:#d1d5db;border-radius:6px;padding:1px 8px;font-size:12px}.tbm b{color:#fff;background:#2563eb;padding:0 5px;border-radius:3px;margin:0 3px}
+.scb{text-align:center;font:800 clamp(36px,9vh,80px)/1.1 system-ui;color:var(--tx)}.scb small{display:block;font-size:.3em;font-weight:600;color:var(--mu);line-height:1.5}
+.kb{--kh:clamp(30px,5.6vh,54px);padding-bottom:clamp(40px,8vh,72px);gap:5px;width:min(100%,calc(var(--kh)*17 + 70px));margin:0 auto}.kr{gap:5px}.kb .k{height:var(--kh)}
+.k{background:var(--kk)!important;color:var(--kt);border:1.5px solid var(--kbd);border-top:1.5px solid var(--kbd);border-radius:5px;box-shadow:0 2px 0 #0003;flex-direction:column;line-height:1.05;gap:1px}
+.k.m{background:var(--km)!important}.k.b:after{background:var(--kt)}.k s{text-decoration:none;font-size:.85em;opacity:.85}.k i{font-style:normal}
+.k.next{background:#fde047!important;color:#111;box-shadow:0 0 0 3px #f59e0b;transform:translateY(-2px)}
+.k.bad{background:#ef4444!important;color:#fff}.k.ok{background:#bbf7d0!important;color:#111}
+.k.cw{background:#ef4444!important;color:#fff;animation:shk .4s infinite}
+.k.dn{background:#2563eb!important;color:#fff;transform:translateY(2px);box-shadow:none;animation:none}
+.pl{position:absolute;bottom:-25px;height:clamp(60px,12vh,100px);border-radius:48% 48% 25% 25%;background:radial-gradient(ellipse at 50% 25%,#fbdcc4,#e0a97f 60%,#b57650);box-shadow:inset 0 10px 18px #fff5,0 -4px 14px #0005;opacity:.92;transition:left .28s,width .28s}
+.f b{position:relative;opacity:.9;backdrop-filter:none;border:0!important;background:linear-gradient(90deg,#a96d47,#e6b48b 22%,#fbe0c8 48%,#e3ac82 78%,#9f6340)!important;box-shadow:0 8px 12px #0006,inset 0 -12px 12px #7a3d1a66,inset 0 8px 10px #fff6}
+.f b:before{content:"";position:absolute;top:3%;left:20%;width:60%;height:20%;border-radius:45% 45% 55% 55%;background:linear-gradient(#fff7f0,#f1c0b0);box-shadow:inset 0 -2px 3px #b7745a99,0 0 0 1px #b7745a66}
+.f b:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(transparent 44%,#7a3d1a55 45%,transparent 47%,transparent 68%,#7a3d1a55 69%,transparent 71%)}
+.f.on b{box-shadow:0 0 0 3px var(--c),0 0 18px var(--c),0 8px 12px #0006,inset 0 -12px 12px #7a3d1a66,inset 0 8px 10px #fff6}
+.f.badf b{box-shadow:0 0 0 3px #ef4444,0 0 18px #ef4444}
+</style><style>
+:root{--ho:#ffcfae;--g1:#fff0e2;--g2:#e7b08a}:root[data-theme="light"]{--ho:#a85f37;--g1:#fff;--g2:#c8855c}
+#hs{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:4;overflow:hidden;filter:drop-shadow(0 3px 3px #0004)}
+.hb{fill:url(#hg);stroke:var(--ho);stroke-width:1.7;stroke-linejoin:round}.hp{stroke-width:1.3;opacity:.75}
+.hj{fill:none;stroke:var(--ho);stroke-width:1.1;opacity:.55;stroke-linecap:round}.hs2{fill:none;stroke:#fff;stroke-width:2.5;opacity:.3;stroke-linecap:round}
+.hnl{fill:#fff3;stroke:var(--ho);stroke-width:1;opacity:.85}
+</style><style>.kb{--kh:clamp(32px,6.4vh,56px);width:min(100%,calc(var(--kh)*22 + 70px))}aside.col:first-child .cd{padding:8px}aside.col:first-child .md{padding:5px 10px;margin-bottom:3px}aside.col:first-child .pt{margin-bottom:6px}aside.col:first-child .sx{padding:5px 4px}aside.col:first-child .sx b{font-size:19px;margin:0}aside.col:first-child .sx span{font-size:10px}aside.col:first-child .sg{gap:6px}aside.col:first-child .ctl{margin-top:6px}aside.col:first-child{gap:8px}</style><style>#pop{position:fixed;inset:0;z-index:200;background:#000b;display:flex;align-items:center;justify-content:center;padding:16px}#pop[hidden]{display:none}
+#pc{width:min(640px,100%);max-height:96vh;overflow:auto;background:var(--cd);color:var(--tx);border:1px solid var(--bd);border-radius:18px;box-shadow:0 20px 60px #000c;animation:pup .2s ease-out}@keyframes pup{from{opacity:0;transform:scale(.94)}}
+#ph{padding:14px 22px;font:800 20px/1.3 system-ui;color:#fff}#pb{padding:16px 22px 4px;font-size:16px;line-height:1.6}#pb .sub{color:var(--mu);font-size:15px;margin-bottom:10px}
+#pb ol{margin:0;padding-left:22px;font-size:16px;line-height:1.6;color:var(--tx)}#pb li{margin-bottom:10px}#pb .tbm{display:block;width:max-content;margin-top:6px}
+#pf{display:flex;gap:10px;padding:12px 22px 20px;flex-wrap:wrap}#pf .bt{flex:1;min-width:150px;padding:12px;font-size:14px}
+.hb{stroke-width:1.5}.hp{opacity:.55}.hj{opacity:.4}.hs2{opacity:.18}.hnl{fill:#fff1}</style></head><body>
 <div id="app">
 <aside class="col">
- <div class="cd brand"><div class="lg">⌨️</div><div><b>GÕ PHÍM BÁ KHÍ</b><span>Luyện gõ 10 ngón chuẩn quốc tế</span><span id="pn" title="Bấm để đổi tên" style="display:block;color:var(--ac);font-weight:700;cursor:pointer"></span></div></div>
+ <div class="cd brand"><div class="lg">⌨️</div><div><b>GÕ PHÍM BÁ KHÍ</b><span>Thiết kế bởi Thầy Minh</span><span id="pn" title="Bấm để đổi tên" style="display:block;color:var(--ac);font-weight:700;cursor:pointer"></span></div></div>
  <div class="cd"><h4 class="pt">Chế độ luyện tập</h4><div id="mds"></div></div>
  <div class="cd" style="--c:var(--ok)"><h4 class="pt">Thống kê thời gian thực</h4>
   <div class="sg"><div class="sx"><span>Tốc độ (WPM)</span><b id="sw" style="color:var(--ac)">0</b></div><div class="sx"><span>Chính xác</span><b id="sa" style="color:var(--ok)">100%</b></div><div class="sx"><span>Thời gian</span><b id="stm">0:00</b></div><div class="sx"><span>Ký tự</span><b id="sc" style="font-size:20px;line-height:36px">0/0</b></div></div>
   <div class="ctl"><button class="bt p" id="bn">🔄 Bài mới</button><button class="bt" id="bp">⏸ Tạm dừng</button><button class="bt" id="br">↺ Làm lại</button></div></div>
- <div class="cd" id="hcl" style="--c:var(--ac2)"><svg id="hl" viewBox="60 20 290 185"></svg></div>
+ 
 </aside>
 <main class="col">
  <div class="cd" id="tp"><div class="pg"><i id="pg"></i></div><div id="cb"></div><div id="tbox"></div>
@@ -112,20 +153,17 @@ aside.col{overflow-y:auto;overflow-x:hidden}
  <div class="cd" id="gp" style="display:none"><h4 class="pt">Mưa chữ – gõ từ trước khi chạm đáy</h4>
   <div class="sg" style="grid-template-columns:repeat(4,1fr);margin-bottom:10px"><div class="sx"><span>Điểm</span><b id="gs">0</b></div><div class="sx"><span>Mạng</span><b id="gl" style="font-size:18px;line-height:36px">❤️</b></div><div class="sx"><span>Cấp độ</span><b id="gv">1</b></div><div class="sx"><span>Kỷ lục</span><b id="gb">0</b></div></div>
   <div id="arena"><div id="gov"></div></div></div>
- <div class="cd" id="ip" style="--c:var(--ac2)"><h4 class="pt">Ô nhập liệu – gõ theo đoạn văn phía trên<em id="hint"></em></h4><textarea id="ti" placeholder="Bấm vào đây rồi gõ theo đoạn văn phía trên…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea></div>
- <div class="cd" id="kp" style="--c:#f59e0b"><h4 class="pt">Bàn phím mô phỏng</h4><div class="scx"><div class="kb" id="kb"></div></div><div id="tlw"><div id="tlx"><span>TELEX:</span> <i><b>AA</b> = Â</i><i><b>EE</b> = Ê</i><i><b>OO</b> = Ô</i><i><b>AW</b> = Ă</i><i><b>OW</b> = Ơ</i><i><b>UW</b> = Ư</i><i><b>DD</b> = Đ</i><i><b>S</b> = SẮC</i><i><b>F</b> = HUYỀN</i><i><b>R</b> = HỎI</i><i><b>X</b> = NGÃ</i><i><b>J</b> = NẶNG</i></div></div></div>
+ <div class="cd" id="ip" style="--c:var(--ac2)"><h4 class="pt"><em id="hint"></em></h4><textarea id="ti" placeholder="Bấm vào đây rồi gõ theo đoạn văn phía trên…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea></div>
+ <div class="cd" id="kp" style="--c:#f59e0b"><div class="scx"><div class="kb" id="kb"></div></div></div>
 </main>
 <aside class="col">
- <div class="cd"><h4 class="pt" style="--c:#a855f7">Cài đặt hệ thống</h4><div class="tg"><button id="bth"><span>🌓</span><em>Sáng / Tối</em></button><button id="bfs"><span>⛶</span><em>Toàn màn hình</em></button><button id="bsn"><span>🔊</span><em id="snl">Âm thanh: Bật</em></button></div></div>
- <div class="cd"><h4 class="pt" style="--c:#f43f8e">Phân tích ngón tay<em>% chính xác</em></h4><div id="fgs"></div></div>
- <div class="cd" id="rul"><h4 class="pt" style="--c:#f59e0b">Quy tắc đặt ngón tay</h4><ol>
-  <li>Đặt hai ngón trỏ lên <b>F</b> (tay trái) và <b>J</b> (tay phải) – hai phím có gờ nổi định vị.</li>
-  <li>Gõ xong phím hàng trên hoặc dưới, <b>đưa ngón tay về hàng cơ sở</b> ASDF JKL;.</li>
-  <li>Chữ hoa: giữ Shift bằng <b>ngón út tay đối diện</b>. Phím Space dùng ngón cái.</li>
-  <li><b>Telex:</b> aa=â, ee=ê, oo=ô, aw=ă, ow=ơ, uw=ư, dd=đ. Dấu: s sắc, f huyền, r hỏi, x ngã, j nặng. Chương trình hướng dẫn từng phím.</li><li>Bật hay tắt bộ gõ tiếng Việt (Unikey, EVKey) đều được. Gõ sai thì nhấn <b>Backspace</b> để sửa.</li></ol></div>
- <div class="cd" id="hcr" style="--c:var(--ac2)"><svg id="hr" viewBox="410 20 290 185"></svg></div>
+ <div class="cd rs"><div class="tg"><button id="bth" data-tip="Chế độ Sáng / Tối"><span>🌓</span></button><button id="bfs" data-tip="Toàn màn hình"><span>⛶</span></button><button id="bsn" data-tip="Bật / tắt âm thanh"><span>🔊</span></button></div></div>
+ <div class="cd rs tx"><div data-tip="AA → Â"><b>Â</b>AA</div><div data-tip="EE → Ê"><b>Ê</b>EE</div><div data-tip="OO → Ô"><b>Ô</b>OO</div><div data-tip="AW → Ă"><b>Ă</b>AW</div><div data-tip="OW → Ơ"><b>Ơ</b>OW</div><div data-tip="UW → Ư"><b>Ư</b>UW</div><div data-tip="DD → Đ"><b>Đ</b>DD</div><div data-tip="S → dấu sắc"><b>´</b>S</div><div data-tip="F → dấu huyền"><b>`</b>F</div><div data-tip="R → dấu hỏi"><b>?</b>R</div><div data-tip="X → dấu ngã"><b>~</b>X</div><div data-tip="J → dấu nặng"><b>.</b>J</div></div>
+ <div class="cd rs" style="--c:#f43f8e"><div id="fgs"></div></div>
+ <div class="cd rs"><div class="ri" data-tip="Quy tắc đặt ngón tay&#10;- Hai ngón trỏ đặt lên F và J&#10;- Gõ xong đưa ngón về hàng ASDF JKL;&#10;- Shift, Ctrl: đè giữ trước, rồi mới gõ phím&#10;- Gõ tiếng Việt: bật UNIKEY (chữ V ở taskbar)&#10;- Gõ sai thì nhấn Backspace">📖</div></div>
 </aside></div>
 <div id="wl"><div class="cd" style="width:min(420px,100%);text-align:center;padding:28px 24px"><div class="lg" style="margin:0 auto 14px;width:64px;height:64px;font-size:30px">⌨️</div><h2 style="margin:0 0 4px;background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent">GÕ PHÍM BÁ KHÍ</h2><p style="color:var(--mu);margin:0 0 16px">Nhập tên của bạn để vào chơi</p><input id="nm" maxlength="20" placeholder="Tên của bạn…" autocomplete="off"><button class="bt p" id="go" style="width:100%;padding:14px;font-size:15px;margin-top:12px">▶ Vào chơi</button><small style="display:block;margin-top:10px;color:var(--mu)">Chương trình sẽ tự chuyển sang toàn màn hình</small></div></div>
+<div id="pop" hidden><div id="pc"><div id="ph"></div><div id="pb"></div><div id="pf"><button class="bt p" id="pk">✔ Đã xử lý, tiếp tục gõ</button><button class="bt" id="pr">↺ Làm lại bài</button><button class="bt" id="pn2">🔄 Bài mới</button></div></div></div>
 <script>
 let PN='';const esc=t=>t.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const $=s=>document.querySelector(s),pick=a=>a[Math.floor(Math.random()*a.length)];
@@ -133,31 +171,52 @@ const FING=[['Út Trái','#f43f8e','`1qaz'],['Áp Út Trái','#a855f7','2wsx'],[
 const FM={};FING.forEach((f,i)=>[...f[2]].forEach(c=>FM[c]=i));
 const SH={'!':'1','@':'2','#':'3','$':'4','%':'5','^':'6','&':'7','*':'8','(':'9',')':'0','_':'-','+':'=','{':'[','}':']',':':';','"':"'",'<':',','>':'.','?':'/','|':'\\','~':'`'};
 const BASE=c=>SH[c]||c.toLowerCase(),NS=c=>!!SH[c]||c!==c.toLowerCase();
-const KE={};
-(function(){const R=[[...'`1234567890-=',['←',2,'bk']],[['Tab',1.5],...'qwertyuiop[]\\'],[['Caps',1.8],...'asdfghjkl;\'',['Enter',2.3]],[['Shift',2.4,'shl'],...'zxcvbnm,./',['Shift',2.9,'shr']],[['Ctrl',1.3],['Alt',1.3],['Space',7,' '],['Alt',1.3],['Ctrl',1.3]]];
+const KE={},RS={};for(const a in SH)RS[SH[a]]=a;
+(function(){const R=[[...'`1234567890-=',['←',2,'bk']],[['Tab',1.5,'Tab'],...'qwertyuiop[]\\'],[['Caps',1.8,'Caps'],...'asdfghjkl;\'',['Enter',2.3,'Enter']],[['Shift',2.4,'shl'],...'zxcvbnm,./',['Shift',2.9,'shr']],[['Ctrl',1.3,'cl'],['Alt',1.3,'al'],['Space',7,' '],['Alt',1.3,'ar'],['Ctrl',1.3,'cr']]];
 R.forEach(r=>{const d=document.createElement('div');d.className='kr';r.forEach(it=>{const k=document.createElement('div');let id;
- if(typeof it=='string'){k.className='k'+('fj'.includes(it)?' b':'');k.textContent=it;id=it;k.style.setProperty('--c',FING[FM[it]][1])}
+ if(typeof it=='string'){k.className='k'+('fj'.includes(it)?' b':'');k.innerHTML=RS[it]?'<s>'+RS[it]+'</s><i>'+it+'</i>':it;id=it;k.style.setProperty('--c',FING[FM[it]][1])}
  else{k.className='k'+(it[2]==' '?'':' m');k.textContent=it[0];k.style.flexGrow=it[1];id=it[2];if(id==' ')k.style.setProperty('--c',FING[4][1])}
  if(id)KE[id]=k;d.append(k)});$('#kb').append(d)})})();
-(function(){const T=[82,50,36,52],X=[96,138,180,222],NM=['Út','Áp Út','Giữa','Trỏ'];let L='';
-const hand=m=>{let g='<path class="pm" d="M78 128Q78 116 92 116H236Q252 116 252 132L244 186Q242 194 232 194H98Q88 194 86 186Z"/>';
- X.forEach((cx,i)=>{const f=m?8-i:i,c=FING[f][1];g+='<rect class="fg" data-f="'+f+'" x="'+(cx-17)+'" y="'+T[i]+'" width="34" height="'+(142-T[i])+'" rx="17" style="--c:'+c+'"/>';
-  L+='<text class="fl" data-f="'+f+'" x="'+(m?760-cx:cx)+'" y="'+(T[i]-8)+'" text-anchor="middle" style="--c:'+c+'">'+NM[i]+'</text>'});
- g+='<g transform="rotate(-35 246 152)"><rect class="fg" data-f="4" x="240" y="136" width="62" height="32" rx="16" style="--c:'+FING[4][1]+'"/></g>';
- L+='<text class="fl" data-f="4" x="'+(m?760-304:304)+'" y="106" text-anchor="middle" style="--c:'+FING[4][1]+'">Cái</text>';
- return m?'<g transform="translate(760 0) scale(-1 1)">'+g+'</g>':g};
-const H=hand(0)+hand(1)+L+'<text class="hc" x="165" y="172" text-anchor="middle">TAY TRÁI</text><text class="hc" x="595" y="172" text-anchor="middle">TAY PHẢI</text>';$('#hl').innerHTML=H;$('#hr').innerHTML=H})();
-FING.forEach((f,i)=>{const d=document.createElement('div');d.className='fr';d.style.setProperty('--c',f[1]);d.innerHTML='<div><span>'+f[0]+'</span><span id="fa'+i+'">100%</span></div><div class="fb"><i id="fb'+i+'"></i></div>';$('#fgs').append(d)});
-const HOME=['a','s','d','f',' ','j','k','l',';'],FX=[];
-(function(){const o=document.createElement('div');o.id='fo';$('#kb').append(o);
- for(let i=0;i<10;i++){const f=document.createElement('div'),fi=i<9?i:4;f.className='f';f.dataset.f=i==9?'x':fi;f.style.setProperty('--c',FING[fi][1]);f.innerHTML='<b></b>';o.append(f);FX.push(f)}})();
-/* Bàn tay mờ phủ lên bàn phím: mỗi ngón là một thanh mờ từ mép dưới, đầu ngón di chuyển tới phím cần gõ */
-function fingers(tips){const H=$('#kb').offsetHeight,A=KE['a'];if(!A||!A.offsetWidth)return;const w=Math.max(16,A.offsetWidth*.55),sp=KE[' '];
- FX.forEach((f,i)=>{const th=i==4||i==9,home=th?sp:KE[HOME[i]],key=tips[i]||home;
-  let cx=key.offsetLeft+key.offsetWidth/2;const cy=key.offsetTop+key.offsetHeight/2;
-  if(th&&!tips[i])cx=sp.offsetLeft+sp.offsetWidth*(i==9?.3:.7);
-  const ww=th?w*1.15:w,ax=th?cx+(i==9?-40:40):home.offsetLeft+home.offsetWidth/2,ay=H+30,dx=cx-ax,dy=cy-w*.15-ay;
-  f.style.width=ww+'px';f.style.left=(ax-ww/2)+'px';f.style.height=Math.hypot(dx,dy)+'px';f.style.transform='rotate('+Math.atan2(dx,-dy)*180/Math.PI+'deg)'})}
+
+FING.forEach((f,i)=>{const d=document.createElement('div');d.className='fr';d.dataset.tip=f[0];d.style.setProperty('--c',f[1]);d.innerHTML='<div><span>'+f[0]+'</span><span id="fa'+i+'">100%</span></div><div class="fb"><i id="fb'+i+'"></i></div>';$('#fgs').append(d)});
+const HOME=['a','s','d','f',' ','j','k','l',';'];
+const HD=(()=>{
+ const NS='http://www.w3.org/2000/svg',sv=document.createElementNS(NS,'svg');sv.id='hs';
+ sv.innerHTML='<defs><linearGradient id="hg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" style="stop-color:var(--g2);stop-opacity:.12"/><stop offset=".45" style="stop-color:var(--g1);stop-opacity:.06"/><stop offset="1" style="stop-color:var(--g2);stop-opacity:.16"/></linearGradient></defs>';
+ $('#kb').append(sv);
+ const mk=(t,c,p)=>{const e=document.createElementNS(NS,t);e.setAttribute('class',c);p.append(e);return e};
+ const PA=[mk('rect','hb hp',sv),mk('rect','hb hp',sv)],F=[],WF=[.42,.5,.56,.52,.58,.52,.56,.5,.42,.58],OF=[10,4,0,3,0,3,0,4,10,0],hd=[{x:0,y:0},{x:0,y:0}];
+ for(let i=0;i<10;i++){const g=mk('g','',sv);F.push({g,b:mk('rect','hb',g),s:mk('path','hs2',g),c:mk('path','hj',g),n:mk('ellipse','hnl',g),x:0,y:0,t:0,k:'',ini:0})}
+ let Q=null,raf=0;
+ function set(tips){const kb=$('#kb'),A=KE.a;if(!A||!A.offsetWidth)return;
+  const H=kb.offsetHeight,W=kb.offsetWidth,pb=parseFloat(getComputedStyle(kb).paddingBottom)||40,Yb=H-pb,kw=A.offsetWidth;
+  sv.setAttribute('viewBox','0 0 '+W+' '+H);
+  const c=k=>({x:k.offsetLeft+k.offsetWidth/2,y:k.offsetTop+k.offsetHeight/2}),hm=HOME.map(h=>c(KE[h])),sp=c(KE[' ']),pc=[(hm[0].x+hm[3].x)/2,(hm[5].x+hm[8].x)/2],K=[],T=[],AC=[];
+  for(let i=0;i<10;i++){const h=i<5?0:1;
+   if(i==4||i==9){K[i]={x:pc[h]+(h?-1:1)*kw*1.5,y:Yb+pb*.45};T[i]={x:sp.x+(h?1:-1)*kw*.8,y:sp.y+2}}
+   else{K[i]={x:pc[h]+(hm[i].x-pc[h])*.8,y:Yb+2+OF[i]};T[i]={x:hm[i].x,y:hm[i].y}}}
+  Object.keys(tips).forEach(k=>{const el=tips[k];if(!el)return;const i=k==4?9:+k,p=c(el);T[i]={x:p.x,y:p.y-kw*.05};AC[i]=1});
+  const hs=[[0,0],[0,0]];
+  for(let i=0;i<9;i++){if(i==4||!AC[i])continue;const h=i<5?0:1,dx=T[i].x-hm[i].x,dy=T[i].y-hm[i].y;hs[h]=[Math.max(-kw,Math.min(kw,dx*.22)),Math.max(-kw*.5,Math.min(kw*.5,dy*.12))]}
+  Q={K,T,AC,hs,Yb,pb,kw};F.forEach((f,i)=>{if(!f.ini){f.x=T[i].x;f.y=T[i].y;f.ini=1}});raf||(raf=requestAnimationFrame(frame))}
+ function frame(){raf=0;if(!Q)return;const now=performance.now(),{K,T,AC,hs,Yb,pb,kw}=Q;let busy=0;
+  for(let h=0;h<2;h++){const o=hd[h];o.x+=(hs[h][0]-o.x)*.16;o.y+=(hs[h][1]-o.y)*.16;if(Math.abs(hs[h][0]-o.x)+Math.abs(hs[h][1]-o.y)>.3)busy=1;
+   const a=h?5:0,b=h?8:3,th=K[h?9:4].x,L=Math.min(K[a].x,K[b].x,th)-kw*.5,R=Math.max(K[a].x,K[b].x,th)+kw*.5,r=PA[h];
+   r.setAttribute('x',L+o.x);r.setAttribute('y',Yb-4+o.y);r.setAttribute('width',R-L);r.setAttribute('height',pb+50);r.setAttribute('rx',kw*.7)}
+  F.forEach((f,i)=>{const h=i<5?0:1,tg=T[i],o=hd[h];f.x+=(tg.x-f.x)*.3;f.y+=(tg.y-f.y)*.3;if(Math.abs(tg.x-f.x)+Math.abs(tg.y-f.y)>.4)busy=1;
+   const age=now-f.t,dp=age<190?1-age/190:0,bad=f.k=='badf'&&age<320;if(dp>0||bad)busy=1;
+   const w=WF[i]*kw*(1+.1*dp),kx=K[i].x+o.x+(bad?Math.sin(age/20)*3:0),ky=K[i].y+o.y,dx=f.x-kx,dy=f.y-ky,len=Math.max(Math.hypot(dx,dy),w*1.1)*(1-.07*dp),
+    ang=Math.atan2(dx,-dy)*180/Math.PI,b=f.b,j1=-len*.45,j2=-len*.72,cr=(y)=>'M'+(-w*.3)+' '+y+'Q0 '+(y+w*.12)+' '+w*.3+' '+y;
+   f.g.setAttribute('transform','translate('+kx+' '+ky+') rotate('+ang+')');
+   b.setAttribute('x',-w/2);b.setAttribute('y',-len);b.setAttribute('width',w);b.setAttribute('height',len+w*.3);b.setAttribute('rx',w/2);
+   f.c.setAttribute('d',cr(j1)+cr(j2));f.s.setAttribute('d','M'+(-w*.17)+' '+(-len+w*.9)+'L'+(-w*.17)+' '+(-w*.1));
+   f.n.setAttribute('cy',-len+w*.5);f.n.setAttribute('rx',w*.28);f.n.setAttribute('ry',w*.36);
+   const col=bad?'#ef4444':FING[i<9?i:4][1];
+   if(bad||AC[i]){b.style.stroke=col;b.style.strokeWidth=3;b.style.filter='drop-shadow(0 0 6px '+col+')'}else{b.style.stroke='';b.style.strokeWidth='';b.style.filter=''}});
+  if(busy)raf=requestAnimationFrame(frame)}
+ function fx(f,k){const i=f==4?9:f;F[i].t=performance.now();F[i].k=k;raf||(raf=requestAnimationFrame(frame))}
+ return{set,fx}})();
+function fingers(t){HD.set(t)}
 const PR=[['Tốt lắm!','Khá lắm!','Ổn đấy!'],['Giỏi quá!','Chuẩn luôn!','Mượt ghê!'],['Siêu đỉnh!','Quá đỉnh!','Cực chuẩn!'],['BÁ KHÍ!','THẦN TỐC!','HUYỀN THOẠI!']],EM=['👍','✨','🔥','⚡'];
 function praise(a,b,i){let t=0;[3,5,9,15].forEach((m,k)=>{if(a<m&&b>=m)t=k+1});if(b>=25&&Math.floor((b-5)/10)>Math.floor((a-5)/10))t=4;if(!t)return;
  const el=document.createElement('div'),tb=$('#tbox').getBoundingClientRect(),r=(S.sp[Math.min(i,S.sp.length-1)]||$('#tbox')).getBoundingClientRect();
@@ -179,7 +238,7 @@ const TECH=["The CPU executes instructions, while RAM stores the data that progr
 "const total = price * quantity; if (total > 100) { discount = 10; } else { discount = 0; }",
 "Open the terminal, type npm install, and press Enter. Then run: git commit -m 'Add typing app'; git push origin main;",
 "Passwords should be long and unique, such as Blue-Tiger-42! Never share them, and always enable two-factor authentication."];
-const VI=["Ngày xưa, có một người nông dân nghèo sống bên bờ sông. Mỗi sáng, ông đều ra đồng thật sớm và làm việc chăm chỉ đến chiều tối. Nhờ sự cần cù và lòng kiên nhẫn, mùa màng năm nào cũng bội thu, cả làng ai cũng kính trọng ông.",
+const VI=["Buổi sáng ở vùng núi, sương mù còn phủ kín các thung lũng. Tiếng gà gáy vang lên từ những mái nhà sàn, khói bếp bay lên nhẹ nhàng. Em cùng các bạn đến trường trên con đường nhỏ quanh co, lòng vui vẻ và háo hức.", "Sông suối là nguồn nước quý giá của quê hương, nhưng cũng ẩn chứa nhiều nguy hiểm. Em tuyệt đối không tự ý xuống nước khi không có người lớn đi cùng, nhất là vào mùa mưa lũ khi dòng nước chảy xiết.", "Biết bơi là một kỹ năng sống rất quan trọng. Khi gặp người bị đuối nước, em không nên nhảy xuống cứu mà hãy to tiếng kêu gọi người lớn, ném phao hoặc cành cây cho bạn bám vào rồi gọi ngay số cấp cứu.", "Thầy cô giáo như những người lái đò thầm lặng, đưa bao thế hệ học trò sang bờ tri thức. Công lao ấy to lớn biết bao. Mỗi lần nhìn thấy mái tóc thầy cô điểm bạc, em càng thêm kính trọng và biết ơn.", "Mùa xuân đến, trăm hoa đua nở khắp núi rừng. Hoa mai vàng rực rỡ, hoa đào hồng thắm, những cánh én chao liệng trên bầu trời trong xanh. Cả bản làng nhộn nhịp chuẩn bị đón một cái Tết sum vầy, ấm áp.", "Đọc sách là cách tốt nhất để mở mang hiểu biết. Mỗi cuốn sách là một cánh cửa dẫn em đến những vùng đất mới, những con người mới. Hãy dành ít nhất ba mươi phút mỗi ngày để đọc sách trước khi đi ngủ.", "Khi sử dụng mạng Internet, em cần bảo vệ thông tin cá nhân của mình. Không chia sẻ mật khẩu, địa chỉ nhà hay số điện thoại cho người lạ. Gặp nội dung xấu hoặc bị làm phiền, em hãy báo ngay cho thầy cô và cha mẹ.", "Rừng là lá phổi xanh của Trái Đất, che chở cho muôn loài và giữ gìn nguồn nước cho con người. Trồng thêm một cây xanh hôm nay là em đã góp phần làm cho ngày mai tươi đẹp hơn. Hãy cùng nhau bảo vệ rừng.", "Chiếc cầu tre bắc qua con suối nhỏ đã gắn bó với bao thế hệ học sinh của bản. Mỗi sáng, tiếng cười nói của các em vang lên rộn ràng. Có những hôm mưa to, các em dắt tay nhau đi thật chậm để giữ an toàn.", "Tinh thần đoàn kết là sức mạnh vô địch của dân tộc ta. Trong chiến tranh cũng như trong hòa bình, mỗi khi gặp khó khăn, nhân dân cả nước lại chung lòng, chung sức vượt qua. Học sinh chúng em hãy luôn nhớ điều đó.", "Trung thực là đức tính đáng quý nhất của con người. Dù mắc lỗi, em cũng nên dũng cảm nhận lỗi và sửa chữa. Một lời nói dối có thể làm mất đi lòng tin của bạn bè, còn sự thật thà sẽ giúp em được mọi người yêu mến.", "Trong giờ ra chơi, sân trường ngập tràn tiếng cười. Bạn thì nhảy dây, bạn thì đá cầu, bạn lại ngồi dưới gốc phượng đọc truyện. Tiếng trống vang lên báo hiệu giờ học mới, chúng em xếp hàng vào lớp thật trật tự.", "Mỗi người nên có thói quen tiết kiệm nước sạch. Em hãy khóa vòi nước sau khi dùng, tận dụng nước mưa để tưới cây và nhắc nhở các thành viên trong gia đình cùng thực hiện. Những việc nhỏ góp lại sẽ tạo nên điều lớn lao.", "Khi đi xe đạp điện hoặc ngồi sau xe máy, em phải đội mũ bảo hiểm cài quai đúng cách. Tuân thủ luật giao thông là bảo vệ chính mình và mọi người xung quanh. Đừng bao giờ chủ quan, dù chỉ đi một đoạn đường ngắn.", "Ông bà em sống ở một bản nhỏ trên sườn đồi. Mỗi dịp nghỉ hè, em lại về thăm ông bà, theo ông ra nương, theo bà lên nhà bếp. Bữa cơm bên bếp lửa với món canh măng chua là hương vị em nhớ mãi không quên.", "Trí tuệ nhân tạo đang giúp con người làm việc hiệu quả hơn, nhưng chúng ta cần sử dụng nó một cách có trách nhiệm. Em nên tự mình suy nghĩ, kiểm tra lại thông tin và không sao chép nguyên văn khi làm bài tập.", "Ngày mùa, cả bản cùng nhau gặt lúa trên những thửa ruộng bậc thang vàng óng. Tiếng cười nói, tiếng liềm cắt lúa hòa vào nhau thật vui tai. Nhìn bát cơm thơm dẻo, em hiểu rằng mỗi hạt gạo đều thấm đẫm mồ hôi của người nông dân.", "Sức khỏe là vốn quý nhất của mỗi người. Em hãy ăn uống đủ chất, ngủ đủ giấc và tập thể dục đều đặn. Khi thấy trong người khó chịu, em cần nói ngay với cha mẹ hoặc thầy cô để được chăm sóc kịp thời.", "Lòng nhân ái thể hiện qua những hành động giản dị như nhường chỗ cho người già, giúp đỡ bạn gặp khó khăn hay chia sẻ phần quà với các em nhỏ. Cho đi không phải để nhận lại, mà để lòng mình thêm ấm áp.", "Học gõ mười ngón là khởi đầu cho hành trình làm chủ công nghệ. Em hãy giữ lưng thẳng, cổ tay thả lỏng, mắt nhìn vào màn hình chứ không nhìn xuống bàn phím. Luyện tập kiên trì mỗi ngày, tốc độ gõ của em sẽ tăng lên rõ rệt.","Ngày xưa, có một người nông dân nghèo sống bên bờ sông. Mỗi sáng, ông đều ra đồng thật sớm và làm việc chăm chỉ đến chiều tối. Nhờ sự cần cù và lòng kiên nhẫn, mùa màng năm nào cũng bội thu, cả làng ai cũng kính trọng ông.",
 "Có công mài sắt, có ngày nên kim. Bất cứ việc gì, nếu chúng ta kiên trì luyện tập mỗi ngày, thành công sẽ đến vào một lúc nào đó. Đừng nản lòng khi gặp khó khăn, vì mỗi lần vấp ngã là một bài học quý giá.",
 "Uống nước nhớ nguồn là đạo lý tốt đẹp của dân tộc Việt Nam. Chúng ta luôn biết ơn ông bà, cha mẹ và thầy cô đã nuôi dưỡng, dạy dỗ mình nên người. Lòng biết ơn là nền tảng của một tâm hồn cao đẹp.",
 "Công nghệ thông tin đang thay đổi thế giới với tốc độ nhanh chóng chưa từng có. Biết gõ phím bằng mười ngón tay giúp em làm việc nhanh hơn, ít sai sót hơn và có thêm nhiều thời gian để sáng tạo.",
@@ -191,7 +250,7 @@ const MD=[{n:'Hàng phím cơ sở',t:'ASDF JKL;',g:()=>W('ask dad sad fall flas
 {n:'Phím trên & dưới',t:'QWER ZXCV',g:()=>W('quiet power write type tower route pretty zoom calm move number combine zinc maze vibe crew went pure exam mix'.split(' '),15)},
 {n:'Đoạn văn tiếng Việt',t:'Truyện/Đạo lý',g:()=>pick(VI)},{n:'Đoạn văn tiếng Anh',t:'Essay',g:()=>pick(ESS)},{n:'Tiếng Anh công nghệ',t:'Code / Eng',g:()=>pick(TECH)},
 {n:'Số & ký hiệu',t:'123 #?',g:()=>pick(['Invoice #2048: 15% off, total $39.50 (tax included). Call 555-0173 before 6:30, please!','Room 301 costs $120.00 per night; breakfast (7:00-9:30) is free for 2 guests & 1 child.','Score: 98/100, rank #3 of 250 students; goal = 100%! Next test: 12-05-2026.'])},
-{n:'Trò chơi Mưa chữ',t:'Game',game:1}];
+{n:'Trò chơi Mưa chữ',t:'Game',game:1},{n:'Phím tắt Ctrl',t:'Ctrl + …',sc:1}];
 MD.forEach((m,i)=>{const b=document.createElement('button');b.className='md';b.innerHTML=(i+1)+'. '+m.n+'<small>'+m.t+'</small>';b.onclick=()=>setMode(i);$('#mds').append(b)});
 const S={m:2,tx:'',i:0,er:0,t0:0,ac:0,pa:0,run:0,sp:[],h:Array(9).fill(0),e:Array(9).fill(0),best:0};try{S.best=+localStorage.getItem('tpbest')||0}catch(e){}
 const st=()=>{const ms=S.ac+(S.t0?Date.now()-S.t0:0);return{ms,w:ms>0&&S.i?Math.round(S.i/5/(ms/60000)):0,a:S.ok+S.er?Math.round(S.ok/(S.ok+S.er)*100):100}};
@@ -202,13 +261,15 @@ function hl(){$('#hint').className='';document.querySelectorAll('.k.next,.fg.on,
  if(S.bd){const k=KE.bk;k.style.setProperty('--c',FING[8][1]);k.classList.add('next');document.querySelectorAll('[data-f="8"]').forEach(x=>x.classList.add('on'));
   $('#hint').className='bd';$('#hint').innerHTML='❌ Gõ sai! Ấn nút <b>←</b> (Backspace) để xóa bằng <b>Ngón Út Phải</b>';fingers({8:k});return}
  const c=S.tx[S.i],ex=S.ks[S.j],b=BASE(ex),fi=FM[b],sh=NS(ex),f=FING[fi],on=i=>document.querySelectorAll('[data-f="'+i+'"]').forEach(x=>x.classList.add('on'));
- const tp={};tp[fi]=KE[b];KE[b]&&KE[b].classList.add('next');on(fi);let h='Gõ phím <b>'+(ex==' '?'Space':ex.toUpperCase())+'</b> bằng <b>Ngón '+f[0]+'</b>';
- if(sh){const si=fi<4?8:0,k=KE[fi<4?'shr':'shl'];k.style.setProperty('--c',FING[si][1]);k.classList.add('next');tp[si]=k;on(si);h+=' + giữ <b>Shift '+(fi<4?'phải':'trái')+'</b>'}
+ const tp={},nm=ex==' '?'Space':ex.toUpperCase();let h;
+ if(sh&&!SD){const si=fi<4?8:0,k=KE[fi<4?'shr':'shl'];k.classList.add('next');tp[si]=k;h='<b>Bước 1:</b> ĐÈ GIỮ <b>Shift '+(fi<4?'phải':'trái')+'</b> bằng <b>Ngón '+FING[si][0]+'</b> (chưa nhả ra), rồi mới gõ phím <b>'+nm+'</b>'}
+ else{tp[fi]=KE[b];KE[b]&&KE[b].classList.add('next');on(fi);h=(sh?'<b>Bước 2:</b> vẫn giữ Shift, ':'')+'Gõ phím <b>'+nm+'</b> bằng <b>Ngón '+f[0]+'</b>';
+  if(sh){const si=fi<4?8:0;tp[si]=KE[fi<4?'shr':'shl'];KE[fi<4?'shr':'shl'].classList.add('next')}}
  if(S.ks.length>1)h+='<span class="tl">«'+c+'» = '+S.ks.map((k,j)=>j==S.j?'['+k.toUpperCase()+']':k.toUpperCase()).join(' + ')+'</span>';
  $('#hint').innerHTML=h;fingers(tp)}
-function load(same){if(MD[S.m].game)return gReset();if(!same)S.tx=MD[S.m].g().normalize('NFC');Object.assign(S,{i:0,j:0,ok:0,er:0,t0:0,ac:0,pa:0,run:1,mx:0,bd:0,sk:0,hw:0});$('#cb').textContent='';ti.value='';S.lv='';S.ks=seq(S.tx[0]);
+function load(same){if(MD[S.m].sc)return scNext(1);if(MD[S.m].game)return gReset();if(!same)S.tx=MD[S.m].g().normalize('NFC');Object.assign(S,{i:0,j:0,ok:0,er:0,t0:0,ac:0,pa:0,run:1,mx:0,bd:0,sk:0,hw:0});$('#cb').textContent='';ti.value='';S.lv='';S.ks=seq(S.tx[0]);
  const tb=$('#tbox');tb.innerHTML='';tb.scrollTop=0;S.sp=[];
- S.tx.split(' ').forEach((w,wi,a)=>{const d=document.createElement('span');d.className='wd';[...w+(wi<a.length-1?' ':'')].forEach(c=>{const s=document.createElement('span');s.className='ch'+(c==' '?' sp':'');s.textContent=c==' '?'_':c;d.append(s);S.sp.push(s)});tb.append(d,document.createElement('wbr'))});
+ S.tx.split(' ').forEach((w,wi,a)=>{const d=document.createElement('span');d.className='wd';[...w+(wi<a.length-1?' ':'')].forEach(c=>{const s=document.createElement('span');s.className='ch'+(c==' '?' sp':'');s.textContent=c==' '?'\u00a0':c;d.append(s);S.sp.push(s)});tb.append(d,document.createElement('wbr'))});
  S.sp[0].classList.add('c');$('#po').classList.remove('on');$('#ro').classList.remove('on');$('#bp').textContent='⏸ Tạm dừng';hl();draw()}
 const TK=c=>[...c.normalize('NFD')].some(m=>TONE[m]);
 function cmp(ty,tw,sp){
@@ -220,13 +281,14 @@ function cmp(ty,tw,sp){
  return{d,nc,n,j:d<nc?V.filter(e=>e.ci==d&&V.indexOf(e)<n).length:0,bad:n<TY.length}}
 /* Đọc chữ đã gõ trong ô nhập ẩn: Unikey bật (đã ra "ấ") hay tắt (còn "aas") đều quy về cùng chuỗi phím */
 function popX(el){if(!el)return;const r=el.getBoundingClientRect(),x=document.createElement('div');x.className='xp';x.textContent='✕';x.style.left=r.left+r.width/2+'px';x.style.top=r.top+'px';document.body.append(x);setTimeout(()=>x.remove(),720)}
-function fingerFx(f,cls){document.querySelectorAll('.fg[data-f="'+f+'"],.f[data-f="'+f+'"]').forEach(x=>{x.classList.remove('tap','badf');void x.getBoundingClientRect();x.classList.add(cls);setTimeout(()=>x.classList.remove(cls),cls=='tap'?170:300)})}
+function fingerFx(f,cls){HD.fx(f,cls)}
 function sync(fk){if(!S.run||S.pa)return;const U=ti.value.replace(/[\r\n]/g,'').normalize('NFC'),uw=U.split(' '),tw=S.tx.split(' ');
  if(U&&!S.t0)S.t0=Date.now();ti.scrollTop=ti.scrollHeight;
  const fi=FM[BASE(S.ks[S.j]||'f')]??4;let i=0,M=0,bad=uw.length>tw.length,j=0;
  for(let w=0;w<tw.length&&w<uw.length;w++){const r=cmp(uw[w]+(w<uw.length-1?' ':''),tw[w],w<tw.length-1);i+=r.d;M+=r.n;if(r.bad)bad=true;if(r.d<r.nc||r.bad){j=r.j;break}}
+ if(S.m==2&&!bad&&uw.some((x,w)=>w<tw.length&&x.length>tw[w].length)){pop('vi');return load(1)}
  if(M>S.mx){const d=M-S.mx;S.ok+=d;S.h[fi]+=d;S.mx=M}
- const nb=bad&&!S.bd;if(nb){S.er++;S.e[fi]++;S.h[fi]++}S.bd=bad;ti.classList.toggle('er',bad);
+ const nb=bad&&!S.bd;if(nb)errPop(U,uw,tw);if(nb){S.er++;S.e[fi]++;S.h[fi]++}S.bd=bad;ti.classList.toggle('er',bad);
  if(nb)S.sk=0;else if(i>S.hw){const a=S.sk;S.sk+=i-S.hw;S.hw=i;praise(a,S.sk,i)}
  $('#cb').textContent=S.sk>=3?'🔥 '+S.sk+' liên tiếp':'';
  S.i=i;S.j=j;S.ks=seq(S.tx[i]||' ');
@@ -254,15 +316,15 @@ function gLoop(n){if(!G.on)return;const a=$('#arena'),dt=Math.min(.1,(n-G.last)/
 function gKey(c){if(!G.on||c==' ')return;if(!G.tg){const m=G.ws.filter(w=>w.t[0]==c).sort((a,b)=>b.y-a.y)[0];if(!m)return;G.tg=m;G.bf='';m.el.classList.add('t')}
  if(G.tg.t[G.bf.length]==c){G.bf+=c;G.tg.el.innerHTML='<i>'+G.bf+'</i>'+G.tg.t.slice(G.bf.length);beep(1);if(G.bf==G.tg.t){G.sc+=G.bf.length*10;G.tg.el.remove();G.ws=G.ws.filter(w=>w!=G.tg);G.tg=null;G.bf='';G.lv=1+Math.floor(G.sc/300);gUi()}}else beep(0)}
 /* UI */
-function setMode(i){S.m=i;document.querySelectorAll('.md').forEach((b,j)=>b.classList.toggle('on',j==i));const g=!!MD[i].game;['#tp','#ip','#kp','#hcl','#hcr'].forEach(x=>$(x).style.display=g?'none':'');$('#gp').style.display=g?'flex':'none';$('#bp').style.display=g?'none':'';
+function setMode(i){S.m=i;document.querySelectorAll('.md').forEach((b,j)=>b.classList.toggle('on',j==i));const g=!!MD[i].game;['#tp','#ip','#kp'].forEach(x=>$(x).style.display=g||(x=='#ip'&&MD[i].sc)?'none':'');$('#gp').style.display=g?'flex':'none';$('#bp').style.display=g?'none':'';
  if(g){S.run=0;gReset()}else{G.on=0;cancelAnimationFrame(G.raf);load()}}
 $('#bn').onclick=()=>MD[S.m].game?gReset():load();$('#br').onclick=()=>MD[S.m].game?gStart():load(1);$('#bp').onclick=pz;$('#bres').onclick=pz;$('#rn').onclick=()=>load();$('#rr').onclick=()=>load(1);
 $('#bth').onclick=()=>{const d=document.documentElement;d.dataset.theme=d.dataset.theme=='light'?'dark':'light';try{localStorage.setItem('tpt',d.dataset.theme)}catch(e){}};
 $('#bfs').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}};
-$('#bsn').onclick=()=>{snd=!snd;$('#snl').textContent='Âm thanh: '+(snd?'Bật':'Tắt')};
+$('#bsn').onclick=()=>{snd=!snd;$('#bsn span').textContent=snd?'🔊':'🔇'};
 try{const t=localStorage.getItem('tpt');if(t)document.documentElement.dataset.theme=t}catch(e){}
 const ti=$('#ti'),KC={Backquote:'`',Minus:'-',Equal:'=',BracketLeft:'[',BracketRight:']',Backslash:'\\',Semicolon:';',Quote:"'",Comma:',',Period:'.',Slash:'/',Space:' '};
-document.addEventListener('keydown',e=>{if(IN||e.ctrlKey||e.metaKey||e.altKey)return;
+document.addEventListener('keydown',e=>{if(!$('#pop').hidden){if(e.key=='Enter'||e.key=='Escape')popClose();if(e.key!='CapsLock')e.preventDefault();return}if(!IN&&MD[S.m].sc){scKey(e);return}if(IN||e.ctrlKey||e.metaKey||e.altKey)return;
  if(e.key=='Shift'){const k=KE[e.location==2?'shr':'shl'];if(k){k.classList.add('ok');setTimeout(()=>k.classList.remove('ok'),120)}return}
  const g=MD[S.m].game;
  if(e.key=='Escape'||(S.pa&&!g)){e.preventDefault();pz();return}
@@ -286,5 +348,31 @@ function enter(){const v=nm.value.trim();if(!v){nm.classList.remove('shk');void 
  if(S.pa)pz();ti.focus()}
 $('#go').onclick=enter;nm.addEventListener('keydown',e=>{if(e.key=='Enter')enter()});
 $('#pn').onclick=()=>{if(S.run&&!S.pa&&!MD[S.m].game)pz();IN=1;wl.hidden=false;nm.focus();nm.select()};
+
+const KID=e=>{const c=e.code||'';return c.startsWith('Key')?c.slice(3).toLowerCase():c.startsWith('Digit')?c.slice(5):({Backspace:'bk',Tab:'Tab',CapsLock:'Caps',Enter:'Enter',ShiftLeft:'shl',ShiftRight:'shr',ControlLeft:'cl',ControlRight:'cr',AltLeft:'al',AltRight:'ar',Space:' '})[c]||KC[c]};
+let SD=0,CD=0;
+function mods(e){const on=e.getModifierState&&e.getModifierState('CapsLock');KE.Caps.classList.toggle('cw',!!on);if(!on&&PK=='caps'&&!$('#pop').hidden)popClose();if(on&&e.type=='keydown'&&e.key!='CapsLock'&&!IN&&!MD[S.m].game)pop('caps')}
+['keydown','keyup'].forEach(t=>document.addEventListener(t,e=>{const k=KE[KID(e)];if(k)k.classList.toggle('dn',t=='keydown');
+ if(e.key=='Shift'){SD=t=='keydown';if(S.run&&!S.pa&&!MD[S.m].game&&!MD[S.m].sc)hl()}
+ if(e.key=='Control'){CD=t=='keydown';if(MD[S.m].sc)scHl()}mods(e)}));
+window.addEventListener('blur',()=>{document.querySelectorAll('.k.dn').forEach(k=>k.classList.remove('dn'));SD=CD=0});
+const TB=(l,ok)=>'<span class="tbm">Taskbar … <b style="background:'+(ok?'#16a34a':'#dc2626')+'">'+l+'</b> 🔊 12:30</span>',
+PM={vi:['#dc2626','⚠️ Chưa gõ được dấu tiếng Việt','<div class="sub">Máy chưa bật bộ gõ tiếng Việt nên chữ chưa ra dấu (ví dụ ra "ngayf" thay vì "ngày"). Em làm theo các bước sau:</div><ol><li>Nhìn góc dưới bên phải màn hình (thanh <b>Taskbar</b>, cạnh đồng hồ), tìm biểu tượng chữ <b>E</b> hoặc <b>V</b>: '+TB('E')+'</li><li>Nếu đang là chữ <b>E</b>: bấm chuột trái vào chữ đó (hoặc nhấn <b>Ctrl + Shift</b>) để đổi sang chữ <b>V</b>: '+TB('V',1)+'</li><li>Không thấy biểu tượng: mở <b>Unikey</b> (hoặc EVKey) trong menu Start, chọn Bảng mã <b>Unicode</b>, Kiểu gõ <b>Telex</b>.</li><li>Thấy chữ <b>V</b> rồi thì bấm <b>Làm lại bài</b> và gõ lại từ đầu.</li></ol>'],
+en:['#ea580c','⚠️ Đang gõ ra chữ có dấu tiếng Việt','<div class="sub">Bài này là tiếng Anh nên phải gõ không dấu. Em làm theo các bước sau:</div><ol><li>Nhìn góc dưới bên phải màn hình (thanh <b>Taskbar</b>, cạnh đồng hồ), biểu tượng đang là chữ <b>V</b>: '+TB('V')+'</li><li>Bấm chuột trái vào chữ đó (hoặc nhấn <b>Ctrl + Shift</b>) để đổi sang chữ <b>E</b>: '+TB('E',1)+'</li><li>Xóa phần gõ sai bằng <b>Backspace</b>, hoặc bấm <b>Làm lại bài</b> để gõ lại từ đầu.</li></ol>'],
+caps:['#dc2626','⚠️ Đang bật Caps Lock (khóa chữ HOA)','<div class="sub">Chữ gõ ra bị viết hoa toàn bộ nên bị tính là sai. Em làm theo các bước sau:</div><ol><li>Nhìn đèn <b>Caps Lock</b> trên bàn phím: đèn sáng nghĩa là đang bật.</li><li>Dùng ngón út tay trái bấm phím <b>Caps Lock</b> (bên trái phím A) <b>một lần</b> để TẮT.</li><li>Đèn tắt, phím Caps trên màn hình hết nháy đỏ thì bấm <b>Tiếp tục gõ</b>.</li></ol>']};
+let PK='',FB=0;
+function pop(k){if(!$('#pop').hidden&&PK==k)return;PK=k;const m=PM[k];$('#ph').style.background=m[0];$('#ph').textContent=m[1];$('#pb').innerHTML=m[2];$('#pop').hidden=0;if(k!='caps'&&document.fullscreenElement){FB=1;document.exitFullscreen().catch(()=>{})}if(S.run&&!S.pa){S.pa=2;if(S.t0){S.ac+=Date.now()-S.t0;S.t0=0}}}
+function popClose(){$('#pop').hidden=1;if(FB){FB=0;try{document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}}if(S.pa==2)S.pa=0;if(!IN)ti.focus()}
+$('#pk').onclick=popClose;$('#pr').onclick=()=>{popClose();load(1)};$('#pn2').onclick=()=>{popClose();load()};
+const NA=x=>/[^\x00-\x7f]/.test(x),STR=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D');
+function errPop(U,uw,tw){if(S.m!=2&&!MD[S.m].game&&NA(U)&&!NA(S.tx))return pop('en');const w=uw.length-1,t=tw[w];if(S.m==2&&t&&uw[w]&&!NA(uw[w])&&t!=STR(t)&&!t.startsWith(uw[w])&&STR(t).toLowerCase().startsWith(uw[w].toLowerCase()))pop('vi')}
+const SC=[['c','Sao chép'],['v','Dán'],['x','Cắt'],['z','Hoàn tác'],['a','Chọn tất cả'],['s','Lưu'],['b','In đậm'],['i','In nghiêng'],['u','Gạch chân'],['f','Tìm kiếm'],['p','In trang'],['y','Làm lại']],SQ={c:SC[0],n:0,e:0};
+function scNext(r){if(r)SQ.n=SQ.e=0;S.run=0;let c;do c=pick(SC);while(c==SQ.c);SQ.c=c;scHl()}
+function scHl(){document.querySelectorAll('.k.next').forEach(x=>x.classList.remove('next'));
+ const c=SQ.c,fi=FM[c[0]],ci=fi<4?'cr':'cl',si=fi<4?8:0,tp={};tp[si]=KE[ci];KE[ci].classList.add('next');let m;
+ if(CD){tp[fi]=KE[c[0]];KE[c[0]].classList.add('next');m='<b>Bước 2:</b> vẫn giữ Ctrl, gõ phím '+c[0].toUpperCase()+' bằng ngón '+FING[fi][0]}else m='<b>Bước 1:</b> ĐÈ GIỮ phím Ctrl bằng ngón '+FING[si][0]+', rồi mới gõ phím '+c[0].toUpperCase();
+ $('#tbox').innerHTML='<div class="scb">Ctrl + '+c[0].toUpperCase()+'<small>'+c[1]+'</small><small>'+m+'</small></div>';$('#cb').textContent='✔ '+SQ.n+'   ✘ '+SQ.e;fingers(tp)}
+function scKey(e){const k=e.key.toLowerCase();if(/^(control|shift|alt|escape|meta)$/.test(k))return;e.preventDefault();if(k.length!=1)return;
+ if(e.ctrlKey&&k==SQ.c[0]){SQ.n++;beep(1);scNext()}else{SQ.e++;beep(0);flash(k,0);scHl()}}
 setMode(2);nm.focus();
 </script></body></html>
