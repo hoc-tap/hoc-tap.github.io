@@ -146,6 +146,116 @@ aside.col:last-child,aside.col:last-child .cd{overflow:visible!important}aside.c
 @media(min-width:1101px){#app{grid-template-columns:176px minmax(0,1fr) 70px}.sx span,.sx b,.brand span,.brand b,.scb small{white-space:nowrap}.sx{min-width:0}.sx b{overflow:hidden;text-overflow:clip}}
 .k.letter{text-transform:none}.k.letter.shift{text-transform:uppercase}
 #tp>.pg{display:none}#tbox{padding-bottom:42px}#bnext{position:absolute;right:12px;bottom:10px;z-index:3;padding:6px 10px;font-size:11px;white-space:nowrap}</style><style>.tsw{width:100%;display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 4px}.tsw .tt{font-size:12px;font-weight:700;line-height:1.2;white-space:nowrap}.tsw .sk{position:relative;width:46px;height:24px;border-radius:999px;background:var(--bd);transition:background .2s}.tsw .sk i{position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0005;transition:transform .2s}.tsw.on .sk{background:var(--ok)}.tsw.on .sk i{transform:translateX(22px)}.tsw .st{font-size:11px;font-weight:800;color:var(--mu)}.tsw.on .st{color:var(--ok)}.fr div:first-child span:last-child{display:none!important}.fr div:first-child span:first-child{font-size:11px!important;line-height:14px!important;font-weight:700}.fr{margin-bottom:5px!important}.fr .fb{height:5px!important;margin-top:3px!important}.tsw .tt{font-size:11px!important}.tsw .st{font-size:10px!important}</style>
+<style>/* Lớp hiển thị ô nhập: luôn ra đúng chữ, bất kể Unikey bật hay tắt */
+.tiw{position:relative}
+#tiv{position:absolute;inset:0;pointer-events:none;overflow:hidden;white-space:pre-wrap;overflow-wrap:break-word;word-break:normal;border:2px solid transparent;margin:0;box-sizing:border-box;z-index:1}
+.tiw.vwon #ti{color:transparent!important;-webkit-text-fill-color:transparent;caret-color:transparent!important}
+.tiw.vwon #ti::selection{background:transparent}
+#tiv .cr{display:none;width:2px;height:1.15em;margin-left:1px;vertical-align:text-bottom;background:#2563eb;animation:crb 1s steps(1) infinite}
+.tiw:focus-within #tiv .cr{display:inline-block}
+@keyframes crb{50%{opacity:0}}
+</style>
+<style>/* Bàn tay mới */
+:root{--sk1:#f6d6b8;--sk2:#e0a67f}:root[data-theme="light"]{--sk1:#f8dcc2;--sk2:#e2a883}
+.hb{fill:url(#hg);stroke:var(--ho);stroke-width:1.5;stroke-linejoin:round}
+.ht{stroke:none;pointer-events:none}
+.hj{fill:none;stroke:var(--ho);stroke-width:1.2;opacity:.5;stroke-linecap:round}
+.hs2{fill:none;stroke:#fff;stroke-width:3;opacity:.35;stroke-linecap:round}
+.hnl{fill:#fff;fill-opacity:.38;stroke:var(--ho);stroke-width:1;opacity:.8}
+.hpm{fill:url(#hp);stroke:none}.hpo{fill:none;stroke:var(--ho);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+#hs{opacity:.66}
+</style>
+<style id="natural-hands-style">
+/* Bàn phím tím lavender, hình bàn tay phủ trong suốt giống mẫu luyện gõ. */
+#kp .kb{padding:0 0 clamp(22px,4.4vh,42px);gap:4px;isolation:isolate;border-radius:12px;}
+#kp .kr{gap:4px;}
+#kp .k{border:1px solid #8c82bd;border-radius:5px;background:linear-gradient(180deg,#f5f3ff,#e7e3fb)!important;color:#26213d;box-shadow:0 2px 0 #665c9c40;}
+#kp .k.m{background:linear-gradient(180deg,#e7e2fa,#d9d2f1)!important;color:#49416d;}
+#kp .k.next{background:linear-gradient(180deg,#a2ef83,#64cf57)!important;border-color:#269747;color:#132d18;box-shadow:inset 0 0 0 1px #288e4e,0 0 0 1px #3db65c;animation:none;transform:none;}
+#kp .k.ok{background:#b4f3c2!important;color:#164b29;}
+#kp .k.bad,#kp .k.cw{background:#ef646d!important;color:#fff;}
+#kp .k.dn{background:#6366c9!important;color:#fff;animation:none;transform:none;box-shadow:inset 0 2px 4px #241b6e55;}
+:root[data-theme="dark"] #kp .k{background:linear-gradient(180deg,#38335c,#282542)!important;color:#f4f0ff;border-color:#746aa5;}
+:root[data-theme="dark"] #kp .k.m{background:linear-gradient(180deg,#444067,#33304e)!important;color:#e3ddfc;}
+:root[data-theme="dark"] #kp .k.next{background:linear-gradient(180deg,#98ed7c,#62ce54)!important;color:#102916;border-color:#4ec65a;}
+:root[data-theme="dark"] #kp .k.ok{background:#8ee4a1!important;color:#123c22;}
+:root[data-theme="dark"] #kp .k.bad,:root[data-theme="dark"] #kp .k.cw{background:#df505c!important;color:#fff;}
+:root[data-theme="dark"] #kp .k.dn{background:#7770d6!important;color:#fff;}
+#hs{opacity:1;filter:none;position:absolute;inset:0;width:100%;height:100%;overflow:hidden;pointer-events:none;z-index:4;}
+#hs .hand-layer{opacity:.49;}
+#hs .hand-body{fill:url(#handSkin);stroke:#b68159;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;}
+#hs .hand-palm-line{fill:none;stroke:#b68159;stroke-width:1.2;opacity:.38;stroke-linecap:round;}
+#hs .hand-active{fill:#d9302500;opacity:0;}
+#hs .hand-active-edge{fill:none;stroke:#d93025;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round;opacity:0;}
+#hs .hand-finger.active .hand-active{opacity:0;}
+#hs .hand-finger.active .hand-active-edge{opacity:1;}
+#hs .hand-finger.error .hand-active{opacity:0;}
+#hs .hand-light{fill:none;stroke:#fff8ec;stroke-width:2.5;opacity:.66;stroke-linecap:round;}
+#hs .hand-joints{fill:none;stroke:#b68159;stroke-width:1.1;opacity:.58;stroke-linecap:round;}
+#hs .hand-nail{fill:url(#handNail);stroke:#bd8968;stroke-width:1;opacity:.9;}
+#hs .hand-finger.active .hand-nail{stroke:#bd8968;}
+#hs .hand-finger.pressing .hand-active{opacity:0;}
+#hs .hand-finger.pressing .hand-active-edge{stroke-width:3.1;opacity:1;}
+#hs .hand-finger.error .hand-active{opacity:0;}
+#hs .hand-finger.error .hand-active-edge{stroke:#d93025;opacity:1;}
+#hs .hand-active,#hs .hand-active-edge{transition:opacity 140ms ease, stroke-width 140ms ease;}
+#kp .k.dn{transform:translateY(2px);box-shadow:inset 0 2px 5px #241b6e66;}
+@media(prefers-reduced-motion:reduce){#hs .hand-active,#hs .hand-active-edge{transition:none;}}
+#kp .kb{padding-bottom:clamp(28px,5.7vh,50px)}
+#kp .telex-guide{position:relative;inset:auto;margin:4px 0 0;padding:0 4px;flex-wrap:wrap;white-space:normal;}
+@media(max-width:700px){#kp .kb{gap:2px;padding-bottom:22px}#kp .kr{gap:2px}#kp .k{font-size:12px}#kp .k.m{font-size:9px}#hs .hand-body{stroke-width:1}#hs .hand-nail,#hs .hand-joints{stroke-width:.7}#hs .hand-active-edge{stroke-width:1.5}}
+</style>
+<style id="welcome-v6-style">
+/* Màn hình vào chơi — giao diện riêng, không ảnh hưởng bộ luyện gõ. */
+#wl{position:fixed;inset:0;z-index:100;display:grid;place-items:center;overflow:auto;padding:24px;color:#f7f5ff;background:radial-gradient(ellipse at 14% 12%,#5543a0 0,transparent 46%),radial-gradient(ellipse at 89% 92%,#322267 0,transparent 43%),#13122c;isolation:isolate}
+#wl[hidden]{display:none}
+#wl::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(#c4b5fd0b 1px,transparent 1px),linear-gradient(90deg,#c4b5fd0b 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(#0009,transparent 88%)}
+#wl .wl-shell{width:min(1080px,100%);margin:auto;border:1px solid #b3a2ef55;border-radius:28px;overflow:hidden;display:grid;grid-template-columns:1.14fr 1fr;background:#211e43;box-shadow:0 32px 90px #08061d99;min-width:0}
+#wl .wl-hero{padding:clamp(26px,4vw,52px);display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 92% 30%,#a58bfa35,transparent 60%),linear-gradient(140deg,#423080,#26224d 90%)}
+#wl .wl-brand{display:flex;align-items:center;gap:10px;color:#e7e0ff;font-size:12px;letter-spacing:.15em;font-weight:800;text-transform:uppercase}
+#wl .wl-logo{width:42px;height:42px;display:grid;place-items:center;border:1px solid #d8cbff66;border-radius:13px;background:#e0d4ff1a;color:#fff}
+#wl .wl-logo svg{width:25px;height:25px}
+#wl h1{font-size:clamp(38px,4.5vw,64px);line-height:.99;letter-spacing:-.05em;margin:24px 0 15px;font-weight:900;color:#fff}
+#wl h1 span{display:block;color:#d7c8ff;margin-top:7px}
+#wl .wl-intro{color:#e2dcf8;font-size:15px;line-height:1.65;margin:0;max-width:400px}
+#wl .wl-keyboard{margin:30px 0 22px;padding:12px;border-radius:17px;border:1px solid #d2c4ff44;background:linear-gradient(145deg,#c6b7ff26,#0b0a2733);box-shadow:0 14px 24px #0d082948;transform:rotate(-3deg);width:100%;max-width:440px;align-self:center}
+#wl .wl-keys{display:flex;gap:5px;margin-bottom:5px;justify-content:center}
+#wl .wl-keys:last-child{margin-bottom:0}
+#wl .wl-key{display:grid;place-items:center;flex:1;min-width:0;height:clamp(24px,3vw,36px);border:1px solid #a99be6;background:linear-gradient(#f3efff,#c7baf3);box-shadow:0 3px 0 #8174ba;color:#40336d;border-radius:5px;font:800 clamp(10px,1.1vw,15px)/1 ui-monospace,Consolas,monospace}
+#wl .wl-key.wl-hit{background:linear-gradient(#dcfce7,#86efac);border-color:#bbf7d0;color:#14532d;box-shadow:0 3px 0 #38996a;animation:wl-key-tap 2.6s ease-in-out infinite}
+#wl .wl-key.wl-hit:nth-child(6){animation-delay:.35s}
+#wl .wl-key.wl-space{flex:5;max-width:50%;font-size:10px;letter-spacing:.08em}
+@keyframes wl-key-tap{0%,28%,100%{transform:translateY(0)}14%{transform:translateY(2px);box-shadow:0 1px 0 #38996a}}
+#wl .wl-features{display:flex;flex-wrap:wrap;gap:8px;color:#ebe5ff;font-size:11px;font-weight:700}
+#wl .wl-features span{display:flex;align-items:center;gap:6px;border:1px solid #c4b5fd42;background:#ffffff0a;border-radius:999px;padding:7px 10px}
+#wl .wl-features i{width:6px;height:6px;background:#a7f3d0;border-radius:50%;display:inline-block}
+#wl .wl-credit{margin:22px 0 0;color:#c0b6e7;font-size:12px}
+#wl .wl-entry{padding:clamp(28px,4vw,50px);background:linear-gradient(150deg,#faf8ff,#f0eafa);color:#2a214a;display:flex;flex-direction:column;justify-content:center;min-width:0}
+#wl .wl-step{display:flex;align-items:center;gap:8px;color:#6b46b6;font-size:11px;text-transform:uppercase;letter-spacing:.13em;font-weight:800}
+#wl .wl-step::before{content:"";height:7px;width:7px;border-radius:50%;background:#8956c9;box-shadow:0 0 0 4px #8956c91b}
+#wl h2{font-size:clamp(25px,3vw,35px);letter-spacing:-.04em;line-height:1.12;margin:15px 0 8px;color:#2b204b}
+#wl .wl-description{margin:0 0 25px;color:#655b7e;line-height:1.5;font-size:14px}
+#wl .wl-form{display:flex;flex-direction:column;gap:15px}
+#wl .wl-field label{font-size:13px;font-weight:800;color:#473760;display:block;margin-bottom:7px}
+#wl .wl-field label small{font-weight:500;color:#766a8c}
+#wl .wl-input{position:relative}
+#wl .wl-input svg{position:absolute;top:50%;left:13px;transform:translateY(-50%);width:20px;height:20px;color:#8a73bb;pointer-events:none}
+#wl #nm{display:block;width:100%;min-width:0;height:51px;padding:12px 13px 12px 42px;border-radius:12px;border:1.5px solid #d6cceb;background:#fff;color:#2a214a;text-align:left;font:600 15px/1.3 system-ui,sans-serif;outline:none;transition:border-color .2s,box-shadow .2s}
+#wl #nm::placeholder{color:#9489a8;font-weight:400}
+#wl #nm:focus{border-color:#9165df;box-shadow:0 0 0 4px #9165df1a}
+#wl #nm[aria-invalid="true"]{border-color:#dc4965;box-shadow:0 0 0 3px #dc49651c}
+#wl .wl-error{color:#b42343;font-size:12px;font-weight:600;margin:6px 0 0}
+#wl .wl-error[hidden]{display:none}
+#wl #go{width:100%;margin-top:4px;min-height:55px;display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:13px;background:linear-gradient(105deg,#6d42cb,#8956d5);color:white;font:800 16px/1.3 system-ui,sans-serif;cursor:pointer;box-shadow:0 5px 0 #5733a6,0 10px 20px #6b46b62d;transition:transform .18s,filter .18s,box-shadow .18s}
+#wl #go:hover{filter:brightness(1.08);transform:translateY(-1px)}
+#wl #go:active{transform:translateY(3px);box-shadow:0 2px 0 #5733a6}
+#wl #go:focus-visible{outline:3px solid #a78bfa;outline-offset:4px}
+#wl .wl-note{margin:20px 0 0;color:#6f6385;font-size:11px;line-height:1.65;text-align:center}
+#wl .wl-note kbd{font:700 10px system-ui;border:1px solid #d3c7ea;border-radius:4px;background:#fff;padding:2px 5px;color:#5b467e}
+@media(max-width:760px){#wl{padding:12px}#wl .wl-shell{max-width:480px;grid-template-columns:1fr;border-radius:22px}#wl .wl-hero{padding:22px 26px}#wl h1{font-size:39px;margin:15px 0 10px}#wl .wl-intro{font-size:13px}#wl .wl-keyboard{margin:18px 0 12px;max-width:320px}#wl .wl-key{height:23px}#wl .wl-credit{margin-top:12px}#wl .wl-entry{padding:24px 26px 29px}#wl .wl-description{margin-bottom:16px}#wl .wl-form{gap:12px}}
+@media(max-height:640px) and (min-width:761px){#wl{padding:12px}#wl .wl-hero,#wl .wl-entry{padding:24px 32px}#wl h1{font-size:46px;margin:15px 0 10px}#wl .wl-keyboard{margin:20px 0 12px}#wl .wl-credit{margin-top:12px}#wl .wl-description{margin-bottom:16px}#wl .wl-form{gap:11px}}
+@media(prefers-reduced-motion:reduce){#wl *{animation:none!important;transition:none!important}}
+</style>
 </head><body>
 <div id="app">
 <aside class="col">
@@ -163,7 +273,7 @@ aside.col:last-child,aside.col:last-child .cd{overflow:visible!important}aside.c
  <div class="cd" id="gp" style="display:none"><h4 class="pt">Mưa chữ – gõ từ trước khi chạm đáy</h4>
   <div class="sg" style="grid-template-columns:repeat(4,1fr);margin-bottom:10px"><div class="sx"><span>Điểm</span><b id="gs">0</b></div><div class="sx"><span>Mạng</span><b id="gl" style="font-size:18px;line-height:36px">❤️</b></div><div class="sx"><span>Cấp độ</span><b id="gv">1</b></div><div class="sx"><span>Kỷ lục</span><b id="gb">0</b></div></div>
   <div id="arena"><div id="gov"></div></div></div>
- <div class="cd" id="ip" style="--c:var(--ac2)"><h4 class="pt"><em id="hint"></em></h4><textarea id="ti" placeholder="Bấm vào đây rồi gõ theo đoạn văn phía trên…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea></div>
+ <div class="cd" id="ip" style="--c:var(--ac2)"><h4 class="pt"><em id="hint"></em></h4><div class="tiw" id="tiw"><textarea id="ti" placeholder="Bấm vào đây rồi gõ theo đoạn văn phía trên…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea><div id="tiv" aria-hidden="true"></div></div></div>
  <div class="cd" id="kp" style="--c:#f59e0b"><div class="scx"><div class="kb" id="kb"></div>
   <div class="telex-guide">
    <strong>Cách gõ Telex:</strong>
@@ -174,14 +284,25 @@ aside.col:last-child,aside.col:last-child .cd{overflow:visible!important}aside.c
  <div class="cd rs"><div class="tg"><button id="bth" data-tip="Chế độ Sáng / Tối"><span>🌓</span></button><button id="bfs" data-tip="Toàn màn hình"><span>⛶</span></button><button id="bsn" data-tip="Bật / tắt âm thanh"><span>🔊</span></button></div></div>
  <div class="cd rs" style="--c:#f43f8e"><div id="fgs"></div></div>
  <div class="cd rs"><button class="bt tsw" id="btp" type="button" role="switch" aria-checked="true" data-tip="Công tắc gõ dấu&#10;- BẬT: gõ dấu sau cùng (hoangf)&#10;- TẮT: gõ dấu tại chỗ (hoafng)"><span class="tt">Gõ dấu sau</span><span class="sk"><i></i></span><span class="st">BẬT</span></button></div>
- <div class="cd rs"><div class="ri" data-tip="Quy tắc đặt ngón tay&#10;- Hai ngón trỏ đặt lên F và J&#10;- Gõ xong đưa ngón về hàng ASDF JKL;&#10;- Shift, Ctrl: đè giữ trước, rồi mới gõ phím&#10;- Gõ tiếng Việt: bật UNIKEY (chữ V ở taskbar)&#10;- Gõ sai thì nhấn Backspace">📖</div></div>
+ <div class="cd rs"><button class="bt tsw on" id="btv" type="button" role="switch" aria-checked="true" data-tip="Telex V / E&#10;- V: app tự ghép phím Telex thành chữ Việt (Unikey tắt vẫn gõ được; cuowif, cuoiwf, cuoifw đều ra cười)&#10;- E: hiện đúng chữ đã gõ, không ghép dấu"><span class="tt">Telex</span><span class="sk"><i></i></span><span class="st">V</span></button></div>
+ <div class="cd rs"><div class="ri" data-tip="Quy tắc đặt ngón tay&#10;- Hai ngón trỏ đặt lên F và J&#10;- Gõ xong đưa ngón về hàng ASDF JKL;&#10;- Shift, Ctrl: đè giữ trước, rồi mới gõ phím&#10;- Gõ tiếng Việt: dùng Unikey hoặc để nút Telex ở V&#10;- Gõ sai thì nhấn Backspace">📖</div></div>
 </aside></div>
-<div id="wl"><div class="cd" style="width:min(420px,100%);text-align:center;padding:28px 24px"><div class="lg" style="margin:0 auto 14px;width:64px;height:64px;font-size:30px">⌨️</div><h2 style="margin:0 0 4px;background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent">GÕ PHÍM BÁ KHÍ</h2><p style="color:var(--mu);margin:0 0 16px">Nhập tên của bạn để vào chơi</p><input id="nm" maxlength="20" placeholder="Tên của bạn…" autocomplete="off"><button class="bt p" id="go" style="width:100%;padding:14px;font-size:15px;margin-top:12px">▶ Vào chơi</button><small style="display:block;margin-top:10px;color:var(--mu)">Chương trình sẽ tự chuyển sang toàn màn hình</small></div></div>
+<div id="wl" role="dialog" aria-modal="true" aria-labelledby="wl-heading"><div class="wl-shell">
+ <section class="wl-hero"><div class="wl-brand"><span class="wl-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M6 13h.01M10 13h.01M14 13h.01M18 13h.01M8 16h8" stroke-width="2.3"/></svg></span> TRẠM LUYỆN GÕ 10 NGÓN</div>
+ <h1 id="wl-heading">GÕ PHÍM <span>BÁ KHÍ</span></h1><p class="wl-intro">Đánh thức tốc độ. Rèn luyện độ chính xác. Chinh phục bàn phím bằng cả 10 ngón tay!</p>
+ <div class="wl-keyboard" aria-hidden="true"><div class="wl-keys"><span class="wl-key">Q</span><span class="wl-key">W</span><span class="wl-key">E</span><span class="wl-key">R</span><span class="wl-key">T</span><span class="wl-key">Y</span><span class="wl-key">U</span><span class="wl-key">I</span><span class="wl-key">O</span><span class="wl-key">P</span></div><div class="wl-keys"><span class="wl-key">A</span><span class="wl-key">S</span><span class="wl-key">D</span><span class="wl-key wl-hit">F</span><span class="wl-key">G</span><span class="wl-key">H</span><span class="wl-key wl-hit">J</span><span class="wl-key">K</span><span class="wl-key">L</span></div><div class="wl-keys"><span class="wl-key">Z</span><span class="wl-key">X</span><span class="wl-key">C</span><span class="wl-key">V</span><span class="wl-key">B</span><span class="wl-key">N</span><span class="wl-key">M</span></div><div class="wl-keys"><span class="wl-key wl-space">SPACE</span></div></div>
+ <div class="wl-features"><span><i></i>8 chế độ luyện tập</span><span><i></i>Gõ Telex tiếng Việt</span><span><i></i>Thử thách Mưa chữ</span></div>
+ <p class="wl-credit">Thiết kế bởi <b>Thầy Minh</b></p></section>
+ <section class="wl-entry"><div class="wl-step">Sẵn sàng vào chơi</div><h2>Chào mừng bạn!</h2><p class="wl-description">Nhập họ và tên để bắt đầu hành trình luyện gõ.</p>
+ <form id="wlform" class="wl-form" novalidate><div class="wl-field"><label for="nm">Họ và tên</label><div class="wl-input"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.3"/><path d="M5 20v-2a7 7 0 0 1 14 0v2"/></svg><input id="nm" maxlength="20" placeholder="Ví dụ: Nguyễn Văn An" autocomplete="name" required aria-describedby="wl-error"></div><p id="wl-error" class="wl-error" hidden role="alert">Bạn hãy nhập họ và tên để vào chơi.</p></div>
+ <button id="go" type="submit">BẮT ĐẦU LUYỆN GÕ <span aria-hidden="true">→</span></button></form>
+ <p class="wl-note">Nhấn <kbd>Enter</kbd> để bắt đầu · Tự chuyển toàn màn hình khi được phép<br>Thông tin chỉ lưu trên trình duyệt này.</p></section>
+ </div></div>
 <div id="pop" hidden><div id="pc"><div id="ph"></div><div id="pb"></div><div id="pf"><button class="bt p" id="pk">✔ Đã xử lý, tiếp tục gõ</button><button class="bt" id="pr">↺ Làm lại bài</button><button class="bt" id="pn2">🔄 Bài mới</button></div></div></div>
 <script>
 let PN='';const esc=t=>t.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const $=s=>document.querySelector(s),pick=a=>a[Math.floor(Math.random()*a.length)];
-const FING=[['Út Trái','#f43f8e','`1qaz'],['Áp Út Trái','#a855f7','2wsx'],['Giữa Trái','#3b82f6','3edc'],['Trỏ Trái','#06b6d4','4rfv5tgb'],['Cái (hai tay)','#10b981',' '],['Trỏ Phải','#f59e0b','6yhn7ujm'],['Giữa Phải','#f97316','8ik,'],['Áp Út Phải','#ef4444','9ol.'],['Út Phải','#d946ef',"0p;/-=[]'\\"]];
+const FING=[['Út Trái','#c02680','`1qaz'],['Áp Út Trái','#8956c9','2wsx'],['Giữa Trái','#16844d','3edc'],['Trỏ Trái','#078da9','4rfv5tgb'],['Cái (hai tay)','#079c87',' '],['Trỏ Phải','#c28813','6yhn7ujm'],['Giữa Phải','#d16a24','8ik,'],['Áp Út Phải','#ba8021','9ol.'],['Út Phải','#bd3455',"0p;/-=[]'\\"]];
 const FM={};FING.forEach((f,i)=>[...f[2]].forEach(c=>FM[c]=i));
 const SH={'!':'1','@':'2','#':'3','$':'4','%':'5','^':'6','&':'7','*':'8','(':'9',')':'0','_':'-','+':'=','{':'[','}':']',':':';','"':"'",'<':',','>':'.','?':'/','|':'\\','~':'`'};
 const BASE=c=>SH[c]||c.toLowerCase(),NS=c=>!!SH[c]||c!==c.toLowerCase();
@@ -195,41 +316,168 @@ R.forEach(r=>{const d=document.createElement('div');d.className='kr';r.forEach(i
 FING.forEach((f,i)=>{const d=document.createElement('div');d.className='fr';d.dataset.tip=f[0];d.style.setProperty('--c',f[1]);d.innerHTML='<div><span>'+f[0]+'</span><span id="fa'+i+'">100%</span></div><div class="fb"><i id="fb'+i+'"></i></div>';$('#fgs').append(d)});
 const HOME=['a','s','d','f',' ','j','k','l',';'];
 const HD=(()=>{
- const NS='http://www.w3.org/2000/svg',sv=document.createElementNS(NS,'svg');sv.id='hs';
- sv.innerHTML='<defs><linearGradient id="hg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" style="stop-color:var(--g2);stop-opacity:.12"/><stop offset=".45" style="stop-color:var(--g1);stop-opacity:.06"/><stop offset="1" style="stop-color:var(--g2);stop-opacity:.16"/></linearGradient></defs>';
- $('#kb').append(sv);
- const mk=(t,c,p)=>{const e=document.createElementNS(NS,t);e.setAttribute('class',c);p.append(e);return e};
- const PA=[mk('rect','hb hp',sv),mk('rect','hb hp',sv)],F=[],WF=[.42,.5,.56,.52,.58,.52,.56,.5,.42,.58],OF=[10,4,0,3,0,3,0,4,10,0],hd=[{x:0,y:0},{x:0,y:0}];
- for(let i=0;i<10;i++){const g=mk('g','',sv);F.push({g,b:mk('rect','hb',g),s:mk('path','hs2',g),c:mk('path','hj',g),n:mk('ellipse','hnl',g),x:0,y:0,t:0,k:'',ini:0})}
- let Q=null,raf=0;
- function set(tips){const kb=$('#kb'),A=KE.a;if(!A||!A.offsetWidth)return;
-  const H=kb.offsetHeight,W=kb.offsetWidth,pb=parseFloat(getComputedStyle(kb).paddingBottom)||40,Yb=H-pb,kw=A.offsetWidth;
-  sv.setAttribute('viewBox','0 0 '+W+' '+H);
-  const c=k=>({x:k.offsetLeft+k.offsetWidth/2,y:k.offsetTop+k.offsetHeight/2}),hm=HOME.map(h=>c(KE[h])),sp=c(KE[' ']),pc=[(hm[0].x+hm[3].x)/2,(hm[5].x+hm[8].x)/2],K=[],T=[],AC=[];
-  for(let i=0;i<10;i++){const h=i<5?0:1;
-   if(i==4||i==9){K[i]={x:pc[h]+(h?-1:1)*kw*1.5,y:Yb+pb*.45};T[i]={x:sp.x+(h?1:-1)*kw*.8,y:sp.y+2}}
-   else{K[i]={x:pc[h]+(hm[i].x-pc[h])*.8,y:Yb+2+OF[i]};T[i]={x:hm[i].x,y:hm[i].y}}}
-  Object.keys(tips).forEach(k=>{const el=tips[k];if(!el)return;const i=k==4?9:+k,p=c(el);T[i]={x:p.x,y:p.y-kw*.05};AC[i]=1});
-  const hs=[[0,0],[0,0]];
-  for(let i=0;i<9;i++){if(i==4||!AC[i])continue;const h=i<5?0:1,dx=T[i].x-hm[i].x,dy=T[i].y-hm[i].y;hs[h]=[Math.max(-kw,Math.min(kw,dx*.22)),Math.max(-kw*.5,Math.min(kw*.5,dy*.12))]}
-  Q={K,T,AC,hs,Yb,pb,kw};F.forEach((f,i)=>{if(!f.ini){f.x=T[i].x;f.y=T[i].y;f.ini=1}});raf||(raf=requestAnimationFrame(frame))}
- function frame(){raf=0;if(!Q)return;const now=performance.now(),{K,T,AC,hs,Yb,pb,kw}=Q;let busy=0;
-  for(let h=0;h<2;h++){const o=hd[h];o.x+=(hs[h][0]-o.x)*.16;o.y+=(hs[h][1]-o.y)*.16;if(Math.abs(hs[h][0]-o.x)+Math.abs(hs[h][1]-o.y)>.3)busy=1;
-   const a=h?5:0,b=h?8:3,th=K[h?9:4].x,L=Math.min(K[a].x,K[b].x,th)-kw*.5,R=Math.max(K[a].x,K[b].x,th)+kw*.5,r=PA[h];
-   r.setAttribute('x',L+o.x);r.setAttribute('y',Yb-4+o.y);r.setAttribute('width',R-L);r.setAttribute('height',pb+50);r.setAttribute('rx',kw*.7)}
-  F.forEach((f,i)=>{const h=i<5?0:1,tg=T[i],o=hd[h];f.x+=(tg.x-f.x)*.3;f.y+=(tg.y-f.y)*.3;if(Math.abs(tg.x-f.x)+Math.abs(tg.y-f.y)>.4)busy=1;
-   const age=now-f.t,dp=age<190?1-age/190:0,bad=f.k=='badf'&&age<320;if(dp>0||bad)busy=1;
-   const w=WF[i]*kw*(1+.1*dp),kx=K[i].x+o.x+(bad?Math.sin(age/20)*3:0),ky=K[i].y+o.y,dx=f.x-kx,dy=f.y-ky,len=Math.max(Math.hypot(dx,dy),w*1.1)*(1-.07*dp),
-    ang=Math.atan2(dx,-dy)*180/Math.PI,b=f.b,j1=-len*.45,j2=-len*.72,cr=(y)=>'M'+(-w*.3)+' '+y+'Q0 '+(y+w*.12)+' '+w*.3+' '+y;
-   f.g.setAttribute('transform','translate('+kx+' '+ky+') rotate('+ang+')');
-   b.setAttribute('x',-w/2);b.setAttribute('y',-len);b.setAttribute('width',w);b.setAttribute('height',len+w*.3);b.setAttribute('rx',w/2);
-   f.c.setAttribute('d',cr(j1)+cr(j2));f.s.setAttribute('d','M'+(-w*.17)+' '+(-len+w*.9)+'L'+(-w*.17)+' '+(-w*.1));
-   f.n.setAttribute('cy',-len+w*.5);f.n.setAttribute('rx',w*.28);f.n.setAttribute('ry',w*.36);
-   const col=bad?'#ef4444':FING[i<9?i:4][1];
-   if(bad||AC[i]){b.style.stroke=col;b.style.strokeWidth=3;b.style.filter='drop-shadow(0 0 6px '+col+')'}else{b.style.stroke='';b.style.strokeWidth='';b.style.filter=''}});
-  if(busy)raf=requestAnimationFrame(frame)}
- function fx(f,k){const i=f==4?9:f;F[i].t=performance.now();F[i].k=k;raf||(raf=requestAnimationFrame(frame))}
- return{set,fx}})();
+ /* Minh họa gõ 10 ngón: hai hình bàn tay SVG liền nét, bán trong suốt.
+    Đích ngón lấy trực tiếp từ tọa độ phím thực; không dùng ảnh cố định. */
+ const NS='http://www.w3.org/2000/svg',kb=$('#kb'),sv=document.createElementNS(NS,'svg');
+ sv.id='hs';sv.setAttribute('aria-hidden','true');
+ sv.innerHTML=`<defs>
+ <linearGradient id="handSkin" x1="0%" y1="0%" x2="12%" y2="100%"><stop offset="0" stop-color="#fff0dc"/><stop offset=".56" stop-color="#f6d1ad"/><stop offset="1" stop-color="#dea478"/></linearGradient>
+ <linearGradient id="handNail" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#fffaf1"/><stop offset="1" stop-color="#f0c8ae"/></linearGradient>
+ </defs>`;
+ kb.append(sv);
+ const mk=(t,c,p)=>{const e=document.createElementNS(NS,t);if(c)e.setAttribute('class',c);p.append(e);return e};
+ // Mỗi tay được vẽ theo thứ tự từ ngón út tới ngón cái, tay phải đối xứng.
+ function ptZero(){return {x:0,y:0}}
+ const hands=[[0,1,2,3,4],[8,7,6,5,9]].map(ids=>{
+  const g=mk('g','hand-layer',sv),body=mk('path','hand-body',g),palm=mk('path','hand-palm-line',g);
+  const fingers=ids.map(i=>{const gr=mk('g','hand-finger',g);gr.dataset.finger=i;
+   return {i,g:gr,fill:mk('path','hand-active',gr),edge:mk('path','hand-active-edge',gr),light:mk('path','hand-light',gr),joint:mk('path','hand-joints',gr),nail:mk('path','hand-nail',gr),pos:null,press:null};});
+  return {g,body,palm,fingers,wrist:ptZero()};
+ });
+ const fs=hands.flatMap(h=>h.fingers),home=['a','s','d','f',' ','j','k','l',';',' '];
+ const colors=FING.map(f=>f[1]).concat(FING[4][1]);
+ const clamp=(n,a,b)=>Math.max(a,Math.min(b,n)),pt=(x,y)=>({x,y}),mix=(a,b,t)=>a+(b-a)*t;
+ const fmt=n=>Math.round(n*100)/100,xy=p=>fmt(p.x)+' '+fmt(p.y),add=(a,b,s=1)=>pt(a.x+b.x*s,a.y+b.y*s);
+ let targets={},layout=null,raf=0,last=0,spaceSide=9;
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ // Hoạt ảnh hướng dẫn chậm hơn, không trì hoãn xử lý phím hay tính điểm.
+ const MOTION={wrist:10,reach:11,pressReach:15,follow:.92,side:.58,vertical:.48,attack:110,hold:290,release:180};
+ function request(){if(!raf)raf=requestAnimationFrame(frame)}
+ function measure(){
+  if(!KE.a.offsetWidth||!kb.offsetWidth)return;
+  const W=kb.clientWidth,H=kb.clientHeight,kw=KE.a.offsetWidth,kh=KE.a.offsetHeight;
+  // offsetLeft/Top không bị sai khi phím đổi màu hoặc đang được nhấn.
+  const center=k=>pt(k.offsetLeft+k.offsetWidth/2,k.offsetTop+k.offsetHeight/2);
+  const floor=KE[' '].offsetTop+KE[' '].offsetHeight;
+  const width=Math.min(kw*.67,kh*.83),sp=center(KE[' ']);
+  sv.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  layout={W,H,kw,kh,width,floor,center};
+  hands.forEach((h,side)=>{
+   const local=p=>pt(side?W-p.x:p.x,p.y);
+   h.g.setAttribute('transform',side?`translate(${W} 0) scale(-1 1)`:'');
+   h.fingers.forEach((f,j)=>{
+    const thumb=j===4,base=local(center(KE[home[f.i]])),ind=local(center(KE[side?'j':'f']));
+    if(thumb){base.x=ind.x+kw*1.05;base.y=sp.y+kh*.13;}
+    // Gốc ngón kéo sát vào lòng bàn tay hơn để tránh hở khe và tạo cảm giác nối liền tự nhiên.
+    const mid=ind.x-kw*1.50;
+    const rx=mid+(base.x-kw*[.31,.33,.31,.27][Math.min(j,3)]-mid)*.72;
+    const root=thumb?pt(ind.x+kw*.03,floor+kh*.24):pt(rx,floor+kh*[-.05,-.13,-.16,-.06][j]);
+    f.baseRoot=root;f.root={...root};f.home=base;f.local=local;f.target=targets[f.i]?(thumb?pt(base.x+kw*.18,sp.y-kh*.09):local(center(targets[f.i]))):base;
+    f.active=!!targets[f.i];f.w=width*[.79,.92,1,.97,1.07][j];
+    if(!f.pos||f.lastW!==W||f.lastH!==H){f.pos={...f.target};f.velocity=pt(0,0);f.depth=0;f.lift=0;h.wrist=pt(0,0);h.wristV=pt(0,0);}f.lastW=W;f.lastH=H;
+   });
+  });request();
+ }
+ function set(tips){targets={...tips};
+  // Backspace là hướng dẫn sửa lỗi, không phải thao tác xóa nội bộ của bộ gõ.
+  if(!Object.values(targets).includes(KE.bk)){
+   for(const f of fs)if(f.press&&f.press.key==='bk')f.press=null;
+   KE.bk.classList.remove('dn','ok','bad');
+  }
+  if(targets[4]){
+   // Ưu tiên ngón cái đối diện tay vừa gõ; cả hai đều đúng kỹ thuật.
+   targets[spaceSide]=targets[4];if(spaceSide!==4)delete targets[4];
+  }else{const ids=Object.keys(targets).map(Number);if(ids.length===1)spaceSide=ids[0]<4?9:4;}
+  measure();}
+ function bez(a,b,c,d,t){const u=1-t;return pt(u*u*u*a.x+3*u*u*t*b.x+3*u*t*t*c.x+t*t*t*d.x,u*u*u*a.y+3*u*u*t*b.y+3*u*t*t*c.y+t*t*t*d.y)}
+ function shape(f,tip){
+  const {kw,kh}=layout,a=f.root,thumb=f.i===4||f.i===9,dx=tip.x-a.x,dy=tip.y-a.y,flex=f.lift||0,depth=f.depth||0;
+  const b=pt(a.x+(thumb?dx*.34:clamp(dx*.10,-kw*.19,kw*.19)),a.y+(thumb?dy*.34:-Math.max(kh*.27,-dy*.36))-flex*kh*.14);
+  const c=pt(tip.x-dx*(thumb?.31:.36),tip.y+(thumb?Math.max(kh*.03,-dy*.22):Math.max(kh*.18,-dy*.2))+flex*kh*.28-depth*kh*.09);
+  const at=t=>{const p=bez(a,b,c,tip,t),p0=bez(a,b,c,tip,Math.max(0,t-.002)),p1=bez(a,b,c,tip,Math.min(1,t+.002));
+   const len=Math.hypot(p1.x-p0.x,p1.y-p0.y)||1,u=pt((p1.x-p0.x)/len,(p1.y-p0.y)/len),n=pt(-u.y,u.x);
+   const rootBulge=1+.14*(1-t)*(1-t);
+   const w=f.w*.5*rootBulge*(1-.24*t+.045*Math.sin(t*Math.PI*3)+depth*.06*t-flex*.04*t);return {p,u,n,w};};
+  const web=thumb?0:.15;
+  const ps=Array.from({length:25},(_,i)=>at(web+(1-web)*i/24)),outer=ps.map(q=>add(q.p,q.n,-q.w)),inner=ps.map(q=>add(q.p,q.n,q.w));
+  const e=ps.at(-1),r=e.w,cap=add(e.p,e.u,r*1.27),capA=add(cap,e.n,-r),capB=add(cap,e.n,r);
+  const path='M'+xy(outer[0])+outer.slice(1).map(p=>'L'+xy(p)).join('')+'C'+xy(capA)+' '+xy(capB)+' '+xy(inner.at(-1))+inner.slice(0,-1).reverse().map(p=>'L'+xy(p)).join('');
+  const crease=t=>{const q=at(t);return 'M'+xy(add(q.p,q.n,-q.w*.59))+'Q'+xy(add(q.p,q.u,-q.w*.22))+' '+xy(add(q.p,q.n,q.w*.59));};
+  const l1=at(.18),l2=at(.51),l3=at(.8),li=q=>add(q.p,q.n,-q.w*.48);
+  f.light.setAttribute('d','M'+xy(li(l1))+'Q'+xy(li(l2))+' '+xy(li(l3)));
+  f.joint.setAttribute('d',thumb?crease(.51):crease(.43)+crease(.48)+crease(.71));
+  const n=e.n,u=e.u,nc=add(e.p,u,-r*.42),nw=r*.61,nh=r*(.91-.16*flex+.05*depth);
+  const np=(x,y)=>add(add(nc,n,x*nw),u,y*nh);
+  f.nail.setAttribute('d','M'+xy(np(-1,-.42))+'C'+xy(np(-1,-1.1))+' '+xy(np(1,-1.1))+' '+xy(np(1,-.42))+'L'+xy(np(1,.24))+'C'+xy(np(1,1.1))+' '+xy(np(-1,1.1))+' '+xy(np(-1,.24))+'Z');
+  return {path,start:outer[0],end:inner[0]};
+ }
+ // Lò xo giảm chấn: chạy theo thời gian thực, giữ vận tốc khi đổi đích giữa chừng.
+ function spring(pos,vel,aim,dt,omega){
+  if(reduced.matches){pos.x=aim.x;pos.y=aim.y;vel.x=vel.y=0;return false;}
+  const decay=Math.exp(-omega*dt);
+  for(const k of ['x','y']){const d=pos[k]-aim[k],v=vel[k],q=v+omega*d;pos[k]=aim[k]+(d+q*dt)*decay;vel[k]=(v-omega*q*dt)*decay;}
+  const moving=Math.hypot(pos.x-aim.x,pos.y-aim.y)>.18||Math.hypot(vel.x,vel.y)>2;
+  if(!moving){pos.x=aim.x;pos.y=aim.y;vel.x=vel.y=0;}return moving;
+ }
+ const smoothstep=t=>{t=clamp(t,0,1);return t*t*(3-2*t)};
+ function keyAim(f,key){return key===KE[' ']&&(f.i===4||f.i===9)?pt(f.home.x+layout.kw*.18,layout.center(KE[' ']).y-layout.kh*.09):f.local(layout.center(key));}
+ function frame(now){raf=0;if(!layout)return;
+  const dt=last?clamp((now-last)/1000,.001,.05):1/60;last=now;let busy=false;
+  const {kh,kw,H}=layout;
+  hands.forEach(h=>{
+   const outlines=[],poses=[];
+   // Tách ba pha: với phím, nhấn/giữ, nhả. Giữ Shift/Ctrl theo keydown/keyup thật.
+   h.fingers.forEach(f=>{
+    let press=f.press,depth=0;
+    if(press){
+     const age=now-press.time,release=press.up==null?null:Math.max(press.time+(reduced.matches?85:MOTION.hold),press.up);
+     const fall=reduced.matches?90:MOTION.release,attack=reduced.matches?55:MOTION.attack;
+     if(release!=null&&now>=release+fall){f.press=null;press=null;}
+     else{depth=smoothstep(age/attack)*(release==null?1:1-smoothstep((now-release)/fall));busy=busy||release!=null||age<attack+10;}
+    }
+    const aim=press&&press.target?keyAim(f,press.target):f.target;
+    poses.push({f,press,aim,depth});
+   });
+   // Cả lòng bàn tay và cổ tay trượt theo hướng tới phím: trái/phải và lên/xuống.
+   // Tọa độ tay phải đã được phản chiếu nên hướng dịch chuyển đúng cho cả hai tay.
+   let wx=0,wy=0,weight=0;
+   const hasPress=poses.some(p=>p.press);
+   poses.forEach(({f,press,aim})=>{if(!press&&(hasPress||!f.active))return;const w=press?1.4:1;wx+=(aim.x-f.home.x)*w;wy+=(aim.y-f.home.y)*w;weight+=w;});
+   const wristAim=pt(clamp(wx/(weight||1)*MOTION.side,-kw*.86,kw*.86),clamp(wy/(weight||1)*MOTION.vertical,-kh*1.05,kh*.49));
+   if(!h.wristV)h.wristV=pt(0,0);
+   if(spring(h.wrist,h.wristV,wristAim,dt,MOTION.wrist))busy=true;
+   poses.forEach(({f,press,aim,depth})=>{
+    const active=!!press||f.active;
+    f.root=add(f.baseRoot,h.wrist);
+    if(!active)aim=add(aim,h.wrist,MOTION.follow);
+    if(spring(f.pos,f.velocity,aim,dt,press?MOTION.pressReach:MOTION.reach))busy=true;
+    const speed=Math.hypot(f.velocity.x,f.velocity.y),liftAim=reduced.matches?0:clamp(speed/(kh*5.5),0,1)*(1-depth);
+    const blend=reduced.matches?1:1-Math.exp(-dt*12);
+    f.lift=mix(f.lift,liftAim,blend);f.depth=depth;
+    if(Math.abs(f.lift-liftAim)>.012)busy=true;else f.lift=liftAim;
+    // Khi với, đầu ngón nhấc lên; lúc nhấn, ngón gập nhẹ và hạ xuống phím.
+    const tip=pt(f.pos.x,f.pos.y-kh*.20*f.lift+kh*.13*depth);
+    const s=shape(f,tip);outlines.push(s);
+    f.g.classList.toggle('active',active);f.g.classList.toggle('pressing',depth>.38);f.g.classList.toggle('error',!!press&&press.kind==='badf');
+    f.fill.setAttribute('d',s.path+'Z');f.edge.setAttribute('d',s.path);
+   });
+   // Nối các gốc ngón bằng đường cong tạo kẽ ngón; chỉ một đường viền cho cả bàn tay.
+   const a=outlines[0].start,z=outlines.at(-1).end,bt=H+kh*1.2+h.wrist.y;
+   let d='M'+xy(pt(a.x+kw*.08,bt))+'Q'+xy(pt(a.x-kw*.06,a.y+kh*.42))+' '+xy(a);
+   outlines.forEach((s,i)=>{if(i){const prev=outlines[i-1].end,gap=Math.abs(s.start.x-prev.x),curve=Math.min(kh*.10,gap*.35);d+='C'+xy(pt(prev.x,prev.y+curve))+' '+xy(pt(s.start.x,s.start.y+curve))+' '+xy(s.start);}d+=s.path.replace(/^M[^L]+/,'');});
+   // Mép trong lòng bàn tay thuôn về cổ tay; không có đoạn phình/cong ngược ở gốc ngón cái.
+   const wxEnd=z.x-kw*.20;
+   d+='C'+xy(pt(z.x-kw*.04,z.y+kh*.24))+' '+xy(pt(wxEnd,z.y+kh*.55))+' '+xy(pt(wxEnd,bt))+'Z';h.body.setAttribute('d',d);
+   h.palm.setAttribute('d','');
+  });
+  if(busy)request();else last=0;
+ }
+ // Chuyển động theo phím vật lý, độc lập với bộ chấm điểm và bộ ghép dấu Telex.
+ const fingerFor=key=>key===' '?spaceSide:({bk:8,Tab:0,Caps:0,Enter:8,shl:0,shr:8,cl:0,cr:8,al:4,ar:9})[key]??FM[key];
+ function down(key){const id=fingerFor(key),obj=fs.find(x=>x.i===id);if(!obj||!KE[key])return;
+  if(obj.press&&obj.press.key===key&&obj.press.up==null)return;
+  obj.press={time:performance.now(),up:null,kind:'tap',key,target:KE[key]};request();}
+ function up(key){for(const f of fs){if(f.press&&f.press.key===key&&f.press.up==null)f.press.up=performance.now();}request();}
+ function releaseAll(){for(const f of fs){if(f.press&&f.press.up==null)f.press.up=performance.now();}request();}
+ function fx(f,kind,key){const id=key===' '?spaceSide:(fingerFor(key)??(f===4?spaceSide:f)),obj=fs.find(x=>x.i===id);if(!obj)return;
+  const now=performance.now();
+  // Chỉ cập nhật màu đúng/sai, không khởi động lại hoạt ảnh vừa được keydown kích hoạt.
+  const prev=key&&fs.find(x=>x.press&&x.press.key===key&&now-x.press.time<300);
+  if(prev){prev.press.kind=kind;request();return;}
+  obj.press={time:now,up:now+75,kind,key,target:KE[key]||targets[id]||KE[home[id]]};request();}
+ if(typeof ResizeObserver!=='undefined')new ResizeObserver(measure).observe(kb);
+ return {set,fx,down,up,releaseAll};
+})();
 function fingers(t){HD.set(t)}
 const PR=[['Tốt lắm!','Khá lắm!','Ổn đấy!'],['Giỏi quá!','Chuẩn luôn!','Mượt ghê!'],['Siêu đỉnh!','Quá đỉnh!','Cực chuẩn!'],['BÁ KHÍ!','THẦN TỐC!','HUYỀN THOẠI!']],EM=['👍','✨','🔥','⚡'];
 function praise(a,b,i){let t=0;[3,5,9,15].forEach((m,k)=>{if(a<m&&b>=m)t=k+1});if(b>=25&&Math.floor((b-5)/10)>Math.floor((a-5)/10))t=4;if(!t)return;
@@ -283,23 +531,27 @@ function hl(){$('#hint').className='';document.querySelectorAll('.k.next,.fg.on,
  if(S.wd&&S.tp>=0)h+='<span class="tl">«'+S.wd+'» = '+S.ks.filter(k=>k!=' ').map((k,j)=>j==S.j?'['+k.toUpperCase()+']':k.toUpperCase()).join(' + ')+'</span>';
  else if(S.ks.length>1&&!S.wd)h+='<span class="tl">«'+c+'» = '+S.ks.map((k,j)=>j==S.j?'['+k.toUpperCase()+']':k.toUpperCase()).join(' + ')+'</span>';
  $('#hint').innerHTML=h;fingers(tp)}
-function load(same){if(MD[S.m].sc)return scNext(1);if(MD[S.m].game)return gReset();if(!same)S.tx=MD[S.m].g().normalize('NFC');Object.assign(S,{i:0,j:0,ok:0,er:0,t0:0,ac:0,pa:0,run:1,mx:0,bd:0,sk:0,hw:0});$('#cb').textContent='';ti.value='';S.lv='';S.ks=seq(S.tx[0]);S.cur=0;S.dn=[];S.tp=-1;S.wd='';
+function load(same){cancelPendingCheck();IME_ACTIVE=false;S.fk=0;S.lk=null;if(MD[S.m].sc)return scNext(1);if(MD[S.m].game)return gReset();if(!same)S.tx=MD[S.m].g().normalize('NFC');Object.assign(S,{i:0,j:0,ok:0,er:0,t0:0,ac:0,pa:0,run:1,mx:0,bd:0,sk:0,hw:0});$('#cb').textContent='';ti.value='';S.lv='';S.ks=seq(S.tx[0]);S.cur=0;S.dn=[];S.tp=-1;S.wd='';
  const tb=$('#tbox');tb.innerHTML='';tb.scrollTop=0;S.sp=[];
  S.tx.split(' ').forEach((w,wi,a)=>{const d=document.createElement('span');d.className='wd';[...w+(wi<a.length-1?' ':'')].forEach(c=>{const s=document.createElement('span');s.className='ch'+(c==' '?' sp':'');s.textContent=c==' '?'\u00a0':c;d.append(s);S.sp.push(s)});tb.append(d,document.createElement('wbr'))});
  S.sp[0].classList.add('c');$('#po').classList.remove('on');$('#ro').classList.remove('on');$('#bp').textContent='⏸ Tạm dừng';hl();draw()}
 const TK=c=>[...c.normalize('NFD')].some(m=>TONE[m]);
 function telexRaw(word){const base=[],tones=[],tail=[],cs=[...word];let L=-1;cs.forEach((c,i)=>{if(/\p{L}/u.test(c))L=i});cs.forEach((c,ci)=>{const keys=seq(c);keys.forEach((key,i)=>(TK(c)&&i==keys.length-1?tones:ci>L?tail:base).push(key))});return base.concat(tones,tail).join('')}
-function cmp(ty,tw,sp){
+function cmp(ty,tw,sp){const ty0=ty;
+ if(S.m===2&&TP==='end'&&NA(tw)){const flexible=viPrefixMatch(ty,tw,sp);if(flexible)return flexible;}
  if(ty[0]=='ư'&&tw[0]=='w')ty='w'+ty.slice(1);
  const E=[],A=[...tw];A.forEach((ch,ci)=>{const q=seq(ch),t=TK(ch);q.forEach((k,x)=>E.push({k,ci,t:t&&x==q.length-1}))});
- const nc=A.length+(sp?1:0),SP=sp?[{k:' ',ci:nc-1}]:[],L=A.reduce((m,ch,ci)=>/\p{L}/u.test(ch)?ci:m,-1),V1=[...E,...SP],V2=[...E.filter(e=>!e.t&&e.ci<=L),...E.filter(e=>e.t),...E.filter(e=>!e.t&&e.ci>L),...SP],
+ let nc=A.length+(sp?1:0),SP=sp?[{k:' ',ci:nc-1}]:[],L=A.reduce((m,ch,ci)=>/\p{L}/u.test(ch)?ci:m,-1),V1=[...E,...SP],V2=[...E.filter(e=>!e.t&&e.ci<=L),...E.filter(e=>e.t),...E.filter(e=>!e.t&&e.ci>L),...SP],
  TY=[...ty].flatMap(c=>seq(c)),f=V=>{let m=0;while(m<TY.length&&m<V.length&&TY[m]===V[m].k)m++;return m},m1=f(V1),m2=f(V2),V=TP=='end'?(m1>m2?V1:V2):V1,n=V===V1?m1:m2;
+ let bad=n<TY.length;if(bad&&S.m!=2&&!NA(tw)){const q=simAccept(ty0,tw,sp);if(q>=0){n=q;V=V1;bad=false}}
+ if(bad&&S.m==2&&TP=='end'&&!NA(tw)){const q=viAccept(ty0,tw,sp,V1.length);if(q>=0){n=q;V=V1;bad=false}}
+ if(S.m===2&&ty0.endsWith(' ')&&n<V.length)bad=true;
  let d=0;while(d<nc&&V.filter(e=>e.ci==d).every(e=>V.indexOf(e)<n))d++;
  const cur=n<V.length?V[n].ci:nc-1,dn=[];for(let c=d;c<nc;c++)if(V.filter(e=>e.ci==c).every(e=>V.indexOf(e)<n))dn.push(c);
- return{d,nc,n,j:n,bad:n<TY.length,ks:V.map(e=>e.k),cur,dn,tp:V.findIndex(e=>e.t),pj:V.filter(e=>e.ci==cur&&V.indexOf(e)<n).length}}
+ return{d,nc,n,j:n,bad,ks:V.map(e=>e.k),cur,dn,tp:V.findIndex(e=>e.t),pj:V.filter(e=>e.ci==cur&&V.indexOf(e)<n).length}}
 /* Đọc chữ đã gõ trong ô nhập ẩn: Unikey bật (đã ra "ấ") hay tắt (còn "aas") đều quy về cùng chuỗi phím */
 function popX(el){if(!el)return;const r=el.getBoundingClientRect(),x=document.createElement('div');x.className='xp';x.textContent='✕';x.style.left=r.left+r.width/2+'px';x.style.top=r.top+'px';document.body.append(x);setTimeout(()=>x.remove(),720)}
-function fingerFx(f,cls){HD.fx(f,cls)}
+function fingerFx(f,cls,key){HD.fx(f,cls,key)}
 function applyTP(){const e=TP=='end',b=$('#btp');if(b){b.classList.toggle('on',e);b.setAttribute('aria-checked',e);b.querySelector('.st').textContent=e?'BẬT':'TẮT'}
  const N={s:'sắc',f:'huyền',r:'hỏi',x:'ngã',j:'nặng'};document.querySelectorAll('.telex-guide>div').forEach(d=>{const k=d.querySelector('b').textContent;if(N[k])d.dataset.tip=e?'Gõ '+k+' sau cùng của từ để thêm dấu '+N[k]+' (ví dụ hoang'+k+')':'Gõ '+k+' ngay sau nguyên âm để thêm dấu '+N[k]+' (ví dụ hoa'+k+'ng)'});}
 document.addEventListener('click',e=>{if(e.target.closest('#btp')){TP=TP=='end'?'in':'end';applyTP();if(S.run&&MD[S.m].g&&!MD[S.m].game&&!MD[S.m].sc)sync()}});
@@ -314,7 +566,7 @@ function sync(fk){if(!S.run||S.pa)return;const U=ti.value.replace(/[\r\n]/g,'').
  $('#cb').textContent=S.sk>=3?'🔥 '+S.sk+' liên tiếp':'';
  S.i=i;S.j=j;if(cw){S.ks=cw.ks;S.cur=cb+cw.cur;S.dn=cw.dn.map(c=>cb+c);S.tp=cw.tp;S.wd=cw.w;S.pj=cw.pj}else{S.ks=seq(S.tx[i]||' ');S.j=0;S.cur=i;S.dn=[];S.tp=-1;S.wd='';S.pj=0}
  S.sp.forEach((s,k)=>{s.className='ch'+(S.tx[k]==' '?' sp':'')+(k<i||S.dn.includes(k)?' d':k==S.cur?' c'+(S.pj?' p':'')+(bad?' e':''):'')});
- if(fk){beep(!bad);flash(S.lk,!bad);fingerFx(FM[S.lk]??fi,bad?'badf':'tap')}
+ if(fk){beep(!bad);if(S.lk&&KE[S.lk]&&S.lk!=='bk'){flash(S.lk,!bad);fingerFx(FM[S.lk]??fi,bad?'badf':'tap',S.lk)}}
  if(bad&&(fk||nb)){popX(S.sp[S.cur]);popX(KE[S.lk]||KE[BASE(S.ks[S.j]||' ')])}
  const tb=$('#tbox');if(S.sp[S.cur])tb.scrollTop=Math.max(0,S.sp[S.cur].offsetTop-(parseFloat(getComputedStyle(tb).lineHeight)||48));
  if(i>=S.tx.length&&!bad)return fin();hl();draw()}
@@ -337,15 +589,16 @@ function gLoop(n){if(!G.on)return;const a=$('#arena'),dt=Math.min(.1,(n-G.last)/
 function gKey(c){if(!G.on||c==' ')return;if(!G.tg){const m=G.ws.filter(w=>w.t[0]==c).sort((a,b)=>b.y-a.y)[0];if(!m)return;G.tg=m;G.bf='';m.el.classList.add('t')}
  if(G.tg.t[G.bf.length]==c){G.bf+=c;G.tg.el.innerHTML='<i>'+G.bf+'</i>'+G.tg.t.slice(G.bf.length);beep(1);if(G.bf==G.tg.t){G.sc+=G.bf.length*10;G.tg.el.remove();G.ws=G.ws.filter(w=>w!=G.tg);G.tg=null;G.bf='';G.lv=1+Math.floor(G.sc/300);gUi()}}else beep(0)}
 /* UI */
-function setMode(i){S.m=i;document.querySelectorAll('.md').forEach((b,j)=>b.classList.toggle('on',j==i));const g=!!MD[i].game;['#tp','#ip','#kp'].forEach(x=>$(x).style.display=g||(x=='#ip'&&MD[i].sc)?'none':'');$('#gp').style.display=g?'flex':'none';$('#bp').style.display=g?'none':'';
+function setMode(i){cancelPendingCheck();IME_ACTIVE=false;HD.releaseAll();S.m=i;document.querySelectorAll('.md').forEach((b,j)=>b.classList.toggle('on',j==i));const g=!!MD[i].game;['#tp','#ip','#kp'].forEach(x=>$(x).style.display=g||(x=='#ip'&&MD[i].sc)?'none':'');$('#gp').style.display=g?'flex':'none';$('#bp').style.display=g?'none':'';
  if(g){S.run=0;gReset()}else{G.on=0;cancelAnimationFrame(G.raf);load()}}
 $('#bn').onclick=()=>MD[S.m].game?gReset():load();$('#br').onclick=()=>MD[S.m].game?gStart():load(1);$('#bnext').onclick=()=>load();$('#bp').onclick=pz;$('#bres').onclick=pz;$('#rn').onclick=()=>load();$('#rr').onclick=()=>load(1);
 $('#bth').onclick=()=>{const d=document.documentElement;d.dataset.theme=d.dataset.theme=='light'?'dark':'light';try{localStorage.setItem('tpt',d.dataset.theme)}catch(e){}};
 $('#bfs').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}};
 $('#bsn').onclick=()=>{snd=!snd;$('#bsn span').textContent=snd?'🔊':'🔇'};
 try{const t=localStorage.getItem('tpt');document.documentElement.dataset.theme=t==='dark'||t==='light'?t:'light'}catch(e){document.documentElement.dataset.theme='light'}
+let IME_ACTIVE=false;
 const ti=$('#ti'),KC={Backquote:'`',Minus:'-',Equal:'=',BracketLeft:'[',BracketRight:']',Backslash:'\\',Semicolon:';',Quote:"'",Comma:',',Period:'.',Slash:'/',Space:' '};
-document.addEventListener('keydown',e=>{if(!$('#pop').hidden){if(e.key=='Enter'||e.key=='Escape')popClose();if(e.key!='CapsLock')e.preventDefault();return}if(!IN&&MD[S.m].sc){scKey(e);return}if(IN||e.ctrlKey||e.metaKey||e.altKey)return;
+document.addEventListener('keydown',e=>{if(!$('#pop').hidden){if(e.key=='Enter'||e.key=='Escape')popClose();if(e.key!='CapsLock')e.preventDefault();return}if(!IN&&MD[S.m].sc){scKey(e);return}if(IN||e.ctrlKey||e.metaKey||e.altKey||e.isComposing||IME_ACTIVE||e.keyCode===229)return;
  if(e.key=='Shift'){const k=KE[e.location==2?'shr':'shl'];if(k){k.classList.add('ok');setTimeout(()=>k.classList.remove('ok'),120)}return}
  const g=MD[S.m].game;
  if(e.key=='Escape'||(S.pa&&!g)){e.preventDefault();pz();return}
@@ -353,27 +606,32 @@ document.addEventListener('keydown',e=>{if(!$('#pop').hidden){if(e.key=='Enter'|
  if(document.activeElement!==ti)ti.focus();
  if(!e.shiftKey&&ti.selectionStart===ti.selectionEnd&&ti.selectionStart!==ti.value.length)ti.setSelectionRange(ti.value.length,ti.value.length);
  if(/^(Enter|Tab|Page\w+)$/.test(e.key)||(!e.shiftKey&&/^(Arrow\w+|Home|End|Delete)$/.test(e.key))){e.preventDefault();return}
- if(e.key=='Backspace'){flash('bk',1);return}
+ if(e.key=='Backspace'){if(S.bd&&!IME_ACTIVE){flash('bk',1);fingerFx(8,'tap','bk')}return}
  S.lk=e.code.startsWith('Key')?e.code.slice(3).toLowerCase():e.code.startsWith('Digit')?e.code.slice(5):KC[e.code];S.fk=1});
-ti.addEventListener('input',e=>{if(MD[S.m].game){ti.value='';return}if(!e.isComposing)ti.setSelectionRange(ti.value.length,ti.value.length);const k=S.fk;S.fk=0;S.lv=ti.value;sync(k)});
-ti.addEventListener('compositionend',()=>{S.lv=ti.value;sync(0)});
+ti.addEventListener('input',e=>{if(MD[S.m].game){ti.value='';return}if(!e.isComposing&&!IME_ACTIVE)ti.setSelectionRange(ti.value.length,ti.value.length);const k=S.fk;S.fk=0;S.lv=ti.value;if(!e.isComposing&&!IME_ACTIVE)sync(k)});
+ti.addEventListener('compositionstart',()=>{IME_ACTIVE=true;});
+ti.addEventListener('compositionend',()=>{IME_ACTIVE=false;S.lv=ti.value;sync(0)});
 setInterval(()=>{if(!MD[S.m].game&&ti.value!==S.lv){S.lv=ti.value;sync(0)}},80);
 ti.addEventListener('mouseup',()=>ti.setSelectionRange(ti.value.length,ti.value.length));['paste','cut','drop'].forEach(t=>ti.addEventListener(t,e=>e.preventDefault()));
-document.addEventListener('click',()=>{if(!IN)ti.focus()});window.addEventListener('focus',()=>{if(!IN)ti.focus()});ti.focus();
-window.addEventListener('resize',()=>hl());
+document.addEventListener('click',()=>{if(!IN)ti.focus()});window.addEventListener('focus',()=>{if(!IN){ti.focus();if(S.run&&!S.pa&&!MD[S.m].game&&!MD[S.m].sc)sync(0)}});ti.focus();
+window.addEventListener('resize',()=>{if(MD[S.m].sc)scHl();else if(!MD[S.m].game)hl()});
 /* Màn hình nhập tên + vào toàn màn hình */
-let IN=1;const nm=$('#nm'),wl=$('#wl');try{nm.value=localStorage.getItem('tpn')||''}catch(e){}
-function enter(){const v=nm.value.trim();if(!v){nm.classList.remove('shk');void nm.offsetWidth;nm.classList.add('shk');nm.focus();return}
- PN=v;try{localStorage.setItem('tpn',v)}catch(e){}$('#pn').textContent='👤 '+v;IN=0;wl.hidden=true;
+let IN=1;const nm=$('#nm'),wl=$('#wl'),wle=$('#wl-error');try{nm.value=localStorage.getItem('tpn')||''}catch(e){}
+function enter(){const v=nm.value.trim();if(!v){wle.hidden=false;nm.setAttribute('aria-invalid','true');nm.classList.remove('shk');void nm.offsetWidth;nm.classList.add('shk');nm.focus();return}
+ wle.hidden=true;nm.removeAttribute('aria-invalid');PN=v;try{localStorage.setItem('tpn',v);localStorage.removeItem('tpclass')}catch(e){}$('#pn').textContent='👤 '+v;$('#pn').title='Bấm để đổi thông tin người chơi';IN=0;wl.hidden=true;
  try{if(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}
  if(S.pa)pz();ti.focus()}
-$('#go').onclick=enter;nm.addEventListener('keydown',e=>{if(e.key=='Enter')enter()});
+$('#wlform').addEventListener('submit',e=>{e.preventDefault();enter()});nm.addEventListener('input',()=>{if(nm.value.trim()){wle.hidden=true;nm.removeAttribute('aria-invalid')}});
 $('#pn').onclick=()=>{if(S.run&&!S.pa&&!MD[S.m].game)pz();IN=1;wl.hidden=false;nm.focus();nm.select()};
 
 const KID=e=>{const c=e.code||'';return c.startsWith('Key')?c.slice(3).toLowerCase():c.startsWith('Digit')?c.slice(5):({Backspace:'bk',Tab:'Tab',CapsLock:'Caps',Enter:'Enter',ShiftLeft:'shl',ShiftRight:'shr',ControlLeft:'cl',ControlRight:'cr',AltLeft:'al',AltRight:'ar',Space:' '})[c]||KC[c]};
 let SD=0,CD=0;
+document.addEventListener('keydown',e=>{if(IN||MD[S.m].game||S.pa||!$('#pop').hidden||e.repeat||e.isComposing||IME_ACTIVE||e.keyCode===229)return;const key=KID(e);if(key&&(key!=='bk'||S.bd))HD.down(key);},true);
+document.addEventListener('keyup',e=>{const key=KID(e);if(key)HD.up(key);},true);
+window.addEventListener('blur',()=>HD.releaseAll());
+document.addEventListener('visibilitychange',()=>{if(document.hidden)HD.releaseAll()});
 function mods(e){const on=e.getModifierState&&e.getModifierState('CapsLock');KE.Caps.classList.toggle('cw',!!on);if(!on&&PK=='caps'&&!$('#pop').hidden)popClose();if(on&&e.type=='keydown'&&e.key!='CapsLock'&&!IN&&!MD[S.m].game)pop('caps')}
-['keydown','keyup'].forEach(t=>document.addEventListener(t,e=>{const k=KE[KID(e)];if(k)k.classList.toggle('dn',t=='keydown');
+['keydown','keyup'].forEach(t=>document.addEventListener(t,e=>{const id=KID(e),k=KE[id];if(k)k.classList.toggle('dn',t=='keydown'&&!e.isComposing&&!IME_ACTIVE&&e.keyCode!==229&&(id!=='bk'||!!S.bd));
  if(e.key=='Shift'){SD=t=='keydown';document.querySelectorAll('.k.letter').forEach(x=>x.classList.toggle('shift',!!SD));if(S.run&&!S.pa&&!MD[S.m].game&&!MD[S.m].sc)hl()}
  if(e.key=='Control'){CD=t=='keydown';if(MD[S.m].sc)scHl()}mods(e)}));
 window.addEventListener('blur',()=>{document.querySelectorAll('.k.dn').forEach(k=>k.classList.remove('dn'));document.querySelectorAll('.k.letter.shift').forEach(k=>k.classList.remove('shift'));SD=CD=0});
@@ -386,8 +644,8 @@ function pop(k){if(!$('#pop').hidden&&PK==k)return;PK=k;const m=PM[k];$('#ph').s
 function popClose(){$('#pop').hidden=1;if(FB){FB=0;try{document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}}if(S.pa==2)S.pa=0;if(!IN)ti.focus()}
 $('#pk').onclick=popClose;$('#pr').onclick=()=>{popClose();load(1)};$('#pn2').onclick=()=>{popClose();load()};
 const NA=x=>/[^\x00-\x7f]/.test(x),STR=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D');
-function errPop(U){if(S.m!=2&&!MD[S.m].game&&NA(U)&&!NA(S.tx))pop('en')}
-function viInputWarning(uw,tw){if(S.m!=2||VI_TIP_SHOWN)return false;const w=uw.length-1,t=tw[w],typed=uw[w];if(!t||!typed||t===STR(t)||NA(typed))return false;if(typed.toLowerCase()!==telexRaw(t).toLowerCase())return false;VI_TIP_SHOWN=1;pop('vi');return true}
+function errPop(U){}/* không còn bắt đổi Unikey: bài Anh tự xử lý */
+function viInputWarning(uw,tw){return false}/* Unikey tắt vẫn gõ được: có bộ gõ Telex riêng */
 const SC=[['c','Sao chép'],['v','Dán'],['x','Cắt'],['z','Hoàn tác'],['a','Chọn tất cả'],['s','Lưu'],['b','In đậm'],['i','In nghiêng'],['u','Gạch chân'],['f','Tìm kiếm'],['p','In trang'],['y','Làm lại']],SQ={c:SC[0],n:0,e:0};
 function scNext(r){if(r)SQ.n=SQ.e=0;S.run=0;let c;do c=pick(SC);while(c==SQ.c);SQ.c=c;scHl()}
 function scHl(){document.querySelectorAll('.k.next').forEach(x=>x.classList.remove('next'));
@@ -396,5 +654,209 @@ function scHl(){document.querySelectorAll('.k.next').forEach(x=>x.classList.remo
  $('#tbox').innerHTML='<div class="scb">Ctrl + '+c[0].toUpperCase()+'<small>'+c[1]+'</small><small>'+m+'</small></div>';$('#cb').textContent='✔ '+SQ.n+'   ✘ '+SQ.e;fingers(tp)}
 function scKey(e){const k=e.key.toLowerCase();if(/^(control|shift|alt|escape|meta)$/.test(k))return;e.preventDefault();if(k.length!=1)return;
  if(e.ctrlKey&&k==SQ.c[0]){SQ.n++;beep(1);scNext()}else{SQ.e++;beep(0);flash(k,0);scHl()}}
+/* ===== BỘ GÕ TỰ ĐỘNG =====
+   - Bài tiếng Việt: luôn Telex. Unikey tắt -> app tự ra dấu; Unikey bật -> giữ nguyên chữ Unikey.
+   - Bài tiếng Anh: Unikey bật vẫn gõ được; app khôi phục chữ Anh để hiển thị và chấm đúng.
+   Ô nhập thật (#ti) không bao giờ bị sửa nội dung (tránh làm Unikey xóa nhầm);
+   chữ hiển thị nằm ở lớp #tiv phủ lên trên. */
+const TXS=['s','f','r','x','j'],TXM={s:'\u0301',f:'\u0300',r:'\u0309',x:'\u0303',j:'\u0323'},VW='aeiouy';
+function vowelFlags(w){return w.map((x,i)=>{let v=VW.includes(x.c);
+ if(v&&x.c=='u'&&i>0&&w[i-1].c=='q'&&!w[i-1].m)v=false;
+ if(v&&x.c=='i'&&i==1&&w[0].c=='g'&&w.length>2&&VW.includes(w[2].c))v=false;return v})}
+function bearing(w,o){const f=vowelFlags(w),runs=[];let cur=[];
+ f.forEach((b,i)=>{if(b)cur.push(i);else if(cur.length){runs.push(cur);cur=[]}});if(cur.length)runs.push(cur);
+ if(!runs.length)return -1;
+ const r=o.last?runs[runs.length-1]:runs[0],mods=r.filter(i=>w[i].m);
+ if(mods.length)return mods[mods.length-1];
+ if(r.length==1)return r[0];
+ const fin=r[r.length-1]<w.length-1;
+ if(r.length==2){const s=w[r[0]].c+w[r[1]].c,sp=(s=='oa'||s=='oe'||s=='uy');
+  if(fin)return r[1];return sp?(o.old?r[0]:r[1]):r[0]}
+ return r[1]}
+function cellsStr(w,o){const b=w.t?bearing(w,o):-1;
+ return w.map((x,i)=>{let s;
+  if(x.c=='d'&&x.m=='-')s='đ';
+  else{s=x.c;if(x.m=='^')s+='\u0302';else if(x.m=='(')s+='\u0306';else if(x.m=='+')s+='\u031B';if(i==b)s+=TXM[w.t];s=s.normalize('NFC')}
+  return x.u?s.toUpperCase():s}).join('')}
+function lastVowelIdx(w){let i=w.length-1;while(i>=0&&!VW.includes(w[i].c))i--;return i}
+function tlxKey(w,k,up,o){
+ const L=w.length?w[w.length-1]:null;
+ if(TXS.includes(k)){if(bearing(w,o)<0)return false;if(w.t==k){w.t='';return false}w.t=k;return true}
+ if(k=='z'){if(w.t){w.t='';return true}return false}
+ if(k=='d'){
+  if(L&&L.c=='d'&&!L.m){L.m='-';return true}
+  if(L&&L.c=='d'&&L.m=='-'){L.m='';w.push({c:'d',u:up,m:''});return true}
+  if(o.far&&w.length>1&&w[0].c=='d'&&!w[0].m){w[0].m='-';return true}
+  return false}
+ if(k=='a'||k=='e'||k=='o'){
+  if(L&&L.c==k&&L.m=='^'){L.m='';w.push({c:k,u:up,m:''});return true}
+  let t=-1;
+  if(L&&L.c==k&&!L.m)t=w.length-1;
+  else if(o.far){const i=lastVowelIdx(w);if(i>=0&&w[i].c==k&&!w[i].m)t=i}
+  if(t>=0){w[t].m='^';return true}
+  return false}
+ if(k=='w'){
+  if(L&&L.sa){w[w.length-1]={c:'w',u:L.u,m:''};return true}
+  if(L&&(L.m=='('||L.m=='+')&&'aou'.includes(L.c)){L.m='';w.push({c:'w',u:up,m:''});return true}
+  let t=-1;
+  if(o.far){for(let i=w.length-1;i>=0;i--){const x=w[i];if('aou'.includes(x.c)&&!x.m){t=i;break}}}
+  else if(L&&'aou'.includes(L.c)&&!L.m)t=w.length-1;
+  if(t>=0){const x=w[t];x.m=x.c=='a'?'(':'+';
+   if(x.c=='o'&&t>0&&w[t-1].c=='u'&&!w[t-1].m)w[t-1].m='+';
+   return true}
+  if(o.wU){w.push({c:'u',u:up,m:'+',sa:1});return true}
+  return false}
+ return false}
+function tlx(raw,o){let out='',w=[];w.t='';
+ const fl=()=>{out+=cellsStr(w,o);w=[];w.t=''};
+ for(const ch of raw){
+  if(!/[A-Za-z]/.test(ch)){fl();out+=ch;continue}
+  const k=ch.toLowerCase();
+  if(!tlxKey(w,k,ch!==k,o))w.push({c:k,u:ch!==k,m:''})}
+ fl();return out}
+/* Mọi cách Unikey/EVKey/OpenKey có thể biến một chuỗi phím thành chữ (tùy cài đặt) */
+const TLV=[];[0,1].forEach(far=>[0,1].forEach(wU=>[0,1].forEach(old=>[0,1].forEach(last=>TLV.push({far,wU,old,last})))));
+const SIMC=new Map();
+function simSet(p){let s=SIMC.get(p);if(!s){s=new Set([p]);TLV.forEach(o=>s.add(tlx(p,o)));if(SIMC.size>6000)SIMC.clear();SIMC.set(p,s)}return s}
+/* Lớp thứ ba: chữ lai do Unikey có/không kiểm tra chính tả. Chấp nhận khi cùng tập phím và đúng thứ tự chữ cái gốc */
+function keyInfo(tb){const bs=[],ex=[];for(const c of tb){const q=seq(c);bs.push(q[0]);for(let i=1;i<q.length;i++)ex.push(q[i])}
+ return{bs:bs.join('').toLowerCase(),all:(bs.join('')+ex.join('')).toLowerCase().split('').sort().join('')}}
+function tolEq(ki,P){if(P.length!=ki.all.length)return false;const pl=P.toLowerCase();if(pl.split('').sort().join('')!==ki.all)return false;
+ let j=0;for(const ch of pl)if(j<ki.bs.length&&ch==ki.bs[j])j++;return j==ki.bs.length}
+function simMatch(tb,tw){const ki=NA(tb)?keyInfo(tb):null;
+ for(let m=tw.length;m>=0;m--){const P=tw.slice(0,m);if(simSet(P).has(tb)||(ki&&tolEq(ki,P)))return m}return -1}
+function simAccept(ty,tw,sp){const sps=ty.endsWith(' '),tb=sps?ty.slice(0,-1):ty,m=simMatch(tb,tw);
+ if(m<0)return -1;if(!sps)return m;return(m==tw.length&&sp)?m+1:-1}
+
+/* Bài tiếng Việt: mọi thứ tự phím Telex ghép ra đúng chữ mục tiêu đều được chấp nhận
+   (cuowif, cuoiwf, cuoifw, cuofiw ... đều ra "cười"). Chỉ áp dụng khi nút "Gõ dấu sau" đang BẬT. */
+const TONERE=/[\u0300\u0301\u0303\u0309\u0323]/;
+function noTone(s){return s.normalize('NFD').replace(/[\u0300\u0301\u0303\u0309\u0323]/g,'').normalize('NFC')}
+function viAccept(ty,tw,sp,vl){
+ const sps=ty.endsWith(' '),tb=sps?ty.slice(0,-1):ty;if(!tb)return -1;
+ const cs=NA(tb)?[tb]:[...new Set(TLV.map(o=>tlx(tb,o)))];let done=false,ok=false;
+ for(const c of cs){const ht=TONERE.test(c.normalize('NFD'));
+  if(c===tw){done=true;ok=true;break}
+  for(let m=tw.length;m>=1&&!ok;m--){const P=tw.slice(0,m);if(c===P||(!ht&&noTone(c)===noTone(P)))ok=true}
+  if(ok)break}
+ if(!ok)return -1;
+ const kn=[...tb].flatMap(c=>seq(c)).length;
+ if(done)return sps?(sp?vl:-1):vl-(sp?1:0);
+ if(sps)return -1;
+ return Math.min(kn,vl-(sp?1:0)-1)}
+/* Gõ dấu linh hoạt: chỉ chấp nhận tiền tố của một cách gõ có thể hoàn thành đúng từ.
+   Một phím w có thể đồng thời tạo ư và ơ; dấu thanh có thể đi trước/sau w.
+   Chỉ khi gõ hết chữ và dấu (và dấu cách nếu cần) mới tính xong từ. */
+const VIPC=new Map();
+function viPaths(word){
+ if(VIPC.has(word))return VIPC.get(word);
+ const chars=[...word],base=[],marks=[],direct=[];
+ chars.forEach((ch,ci)=>{const ks=seq(ch),tone=TK(ch);ks.forEach((k,j)=>{const e={k,ci,ids:[ci],t:tone&&j===ks.length-1};direct.push(e);(j?marks:base).push(e);});});
+ const map=new Map(),seen=new Set();
+ const lastLetter=chars.reduce((a,c,i)=>/\p{L}/u.test(c)?i:a,-1);
+ const core=base.filter(e=>e.ci<=lastLetter),tail=base.filter(e=>e.ci>lastLetter);
+ const canonical=direct.filter(e=>!e.t&&e.ci<=lastLetter).concat(direct.filter(e=>e.t),direct.filter(e=>e.ci>lastLetter));
+ function addPath(path,force=false){
+  const raw=path.map(e=>e.k).join('');if(seen.has(raw))return;seen.add(raw);
+  const opts=TLV.filter(o=>tlx(raw,o)===word);
+  if(!force&&!opts.length)return;
+  for(let n=0;n<=path.length;n++){
+   const p=raw.slice(0,n),entry={path,n};
+   function put(key){const old=map.get(key);if(!old||n===path.length&&old.n!==old.path.length)map.set(key,entry);}
+   put(p);for(const o of opts)put(tlx(p,o));
+  }
+ }
+ // Prefer one w for adjacent ươ; the conventional inline form is the initial hint.
+ const merged=[];let pair=null;
+ for(let i=0;i<marks.length-1;i++){const a=marks[i],b=marks[i+1];if(a.k==='w'&&b.k==='w'&&b.ci===a.ci+1&&base[a.ci].k.toLowerCase()==='u'&&base[b.ci].k.toLowerCase()==='o'){pair=[a,b];break;}}
+ if(pair){const [a,b]=pair,m={...b,ids:[a.ci,b.ci]};for(const e of canonical){if(e===a)continue;merged.push(e===b?m:e);}addPath(merged);}
+ addPath(canonical,true);addPath(direct,true);
+ const markSets=[marks];if(pair){const [a,b]=pair;markSets.unshift(marks.filter(e=>e!==a).map(e=>e===b?{...b,ids:[a.ci,b.ci]}:e));}
+ for(const ms of markSets){let visits=0;
+  function walk(i,left,path){if(++visits>16000)return;
+   if(i===core.length&&!left.length){addPath(path.concat(tail));return;}
+   if(i<core.length)walk(i+1,left,path.concat(core[i]));
+   for(let j=0;j<left.length;j++){const e=left[j];if(i<=e.ci&&!e.t)continue;if(e.t&&i===0)continue;walk(i,left.slice(0,j).concat(left.slice(j+1)),path.concat(e));}
+  }
+  walk(0,ms,[]);
+ }
+ // Unicode nhập trực tiếp cũng là một dạng hợp lệ, kể cả khi bộ gõ ngoài dùng quy tắc riêng.
+ for(let i=0;i<=chars.length;i++){const p=chars.slice(0,i).join(''),n=direct.filter(e=>e.ci<i).length;if(!map.has(p))map.set(p,{path:direct,n});}
+ if(VIPC.size>450)VIPC.clear();VIPC.set(word,map);return map;
+}
+function viPrefixMatch(typed,word,sp){
+ const ended=typed.endsWith(' '),raw=ended?typed.slice(0,-1):typed;
+ const entry=viPaths(word).get(raw);if(!entry)return null;
+ const path=entry.path.slice(),n0=entry.n,complete=n0===path.length,ciLen=[...word].length;
+ if(sp)path.push({k:' ',ci:ciLen,ids:[ciLen],t:false});
+ const bad=ended&&(!sp||!complete),n=n0+(ended&&sp&&complete?1:0),nc=ciLen+(sp?1:0);
+ const done=c=>path.every((e,i)=>!e.ids.includes(c)||i<n);
+ let d=0;while(d<nc&&done(d))d++;
+ const dn=[];for(let c=d;c<nc;c++)if(done(c))dn.push(c);
+ const cur=n<path.length?path[n].ci:Math.max(0,nc-1);
+ return {d,nc,n,j:n,bad,ks:path.map(e=>e.k),cur,dn,tp:path.findIndex(e=>e.t),pj:path.slice(0,n).filter(e=>e.ids.includes(cur)).length};
+}
+/* Nút Telex V/E: V = app tự ghép phím Telex thành chữ Việt khi hiển thị; E = hiện đúng chữ đã gõ */
+let VE='V';
+function applyVE(){const b=$('#btv');if(b){b.classList.toggle('on',VE=='V');b.setAttribute('aria-checked',VE=='V');b.querySelector('.st').textContent=VE}RVS='';try{rv(1)}catch(e){}}
+const SETMODE0=setMode;setMode=function(i){const r=SETMODE0.apply(this,arguments);VE=i==2?'V':'E';applyVE();return r};
+document.addEventListener('click',e=>{if(e.target.closest('#btv')){VE=VE=='V'?'E':'V';applyVE()}});
+/* Chữ hiển thị cho một từ chưa khớp hẳn với đoạn mẫu */
+function restoreEn(wd,t){if(S.m==2||(t&&t.startsWith(wd)))return wd;
+ const m=t?simMatch(wd,t):-1;if(m>=0)return t.slice(0,m);if(!NA(wd))return wd;
+ const a=[...wd].flatMap(c=>seq(c)).join(''),b=telexRaw(wd),cp=x=>{let i=0;while(i<x.length&&t&&i<t.length&&x[i].toLowerCase()==t[i].toLowerCase())i++;return i};
+ return cp(b)>cp(a)?b:a}
+function viDisp(wd){return NA(wd)?wd:tlx(wd,{far:1,wU:1,old:1,last:1})}
+function viewText(){
+ const U=ti.value.replace(/[\r\n]/g,'').normalize('NFC'),uw=U.split(' '),tw=(S.tx||'').split(' '),vi=VE=='V',o=[];let ok=true;
+ for(let w=0;w<uw.length;w++){const t=tw[w],wd=uw[w];let s;
+  if(ok&&t!==undefined&&wd!==''){const r=cmp(wd+(w<uw.length-1?' ':''),t,w<tw.length-1);if(r.d>=[...t].length&&!r.bad)s=t;else ok=false}
+  else if(wd!=='')ok=false;
+  if(s===undefined)s=wd===''?'':vi?viDisp(wd):restoreEn(wd,t||'');
+  o.push(s)}
+ return o.join(' ')}
+const TIW=$('#tiw'),TIV=$('#tiv');let RVS='';
+try{TIV.style.color=getComputedStyle(ti).color}catch(e){}
+function rv(force){
+ const sig=ti.value+'\u0001'+S.tx+'\u0001'+S.m+TP+VE+(document.activeElement===ti?1:0);
+ if(!force&&sig===RVS)return;RVS=sig;
+ try{
+  const cs=getComputedStyle(ti),st=TIV.style;
+  st.font=cs.font||'';if(!st.fontSize){st.fontFamily=cs.fontFamily;st.fontSize=cs.fontSize;st.fontWeight=cs.fontWeight}
+  st.lineHeight=cs.lineHeight;st.padding=cs.padding;st.letterSpacing=cs.letterSpacing;
+  const g=MD[S.m].game||MD[S.m].sc;
+  TIV.textContent=g?'':viewText();
+  const c=document.createElement('i');c.className='cr';TIV.append(c);
+  TIV.scrollTop=TIV.scrollHeight;TIW.classList.add('vwon')}
+ catch(e){TIW.classList.remove('vwon')}}
+ti.addEventListener('input',()=>rv());
+window.addEventListener('resize',()=>rv(1));
+setInterval(()=>rv(),40);
+rv(1);
+
+/* Unikey sửa chữ bằng loạt "xóa lùi + gõ lại" trong vài mili-giây: trạng thái trung gian không được tính là lỗi.
+   Trạng thái sai mới chỉ được chấm sau 180ms nếu nội dung vẫn sai và không còn ghép dấu. */
+const SYNC0=sync;let SYT=0,SYFK=0;
+const ERROR_SETTLE_MS=180;
+function cancelPendingCheck(){clearTimeout(SYT);SYT=0;SYFK=0;}
+ti.addEventListener('compositionstart',cancelPendingCheck);
+window.addEventListener('blur',()=>{IME_ACTIVE=false;cancelPendingCheck();});
+function badNow(){const U=ti.value.replace(/[\r\n]/g,'').normalize('NFC'),uw=U.split(' '),tw=S.tx.split(' ');let bad=uw.length>tw.length;
+ for(let w=0;w<tw.length&&w<uw.length;w++){const r=cmp(uw[w]+(w<uw.length-1?' ':''),tw[w],w<tw.length-1);if(r.bad)bad=true;if(r.d<r.nc||r.bad)break}return bad}
+sync=function(fk){
+ if(!S.run||S.pa||MD[S.m].game||MD[S.m].sc||IME_ACTIVE){cancelPendingCheck();return;}
+ if(fk)SYFK=1;
+ clearTimeout(SYT);SYT=0;
+ if(badNow()&&!S.bd){
+  // UniKey/EVKey có thể phát nhiều sự kiện xóa và nhập lại dấu; chỉ chấm khi chuỗi sai còn ổn định.
+  const value=ti.value,lesson=S.tx,mode=S.m,policy=TP;
+  SYT=setTimeout(()=>{SYT=0;const k=SYFK;SYFK=0;
+   if(IME_ACTIVE||!S.run||S.pa||S.m!==mode||S.tx!==lesson||TP!==policy||ti.value!==value)return;
+   SYNC0(k);
+  },ERROR_SETTLE_MS);return;
+ }
+ const k=fk||SYFK;SYFK=0;return SYNC0(k);
+};
+
 setMode(2);nm.focus();
 </script></body></html>
