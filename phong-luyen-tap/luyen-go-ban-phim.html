@@ -201,9 +201,11 @@ aside.col:last-child,aside.col:last-child .cd{overflow:visible!important}aside.c
 #hs .hand-active,#hs .hand-active-edge{transition:opacity 140ms ease, stroke-width 140ms ease;}
 #kp .k.dn{transform:translateY(2px);box-shadow:inset 0 2px 5px #241b6e66;}
 @media(prefers-reduced-motion:reduce){#hs .hand-active,#hs .hand-active-edge{transition:none;}}
-#kp .kb{padding-bottom:clamp(28px,5.7vh,50px)}
-#kp .telex-guide{position:relative;inset:auto;margin:4px 0 0;padding:0 4px;flex-wrap:wrap;white-space:normal;}
-@media(max-width:700px){#kp .kb{gap:2px;padding-bottom:22px}#kp .kr{gap:2px}#kp .k{font-size:12px}#kp .k.m{font-size:9px}#hs .hand-body{stroke-width:1}#hs .hand-nail,#hs .hand-joints{stroke-width:.7}#hs .hand-active-edge{stroke-width:1.5}}
+#kp .kb{--hand-pad:clamp(28px,5.7vh,50px);padding-bottom:var(--hand-pad)}
+/* Hướng dẫn Telex sát chân phím, nằm dưới lớp SVG bàn tay (z-index:4). */
+#kp .telex-guide{position:absolute;inset:calc(100% - var(--hand-pad) + 3px) 0 auto;margin:0;padding:0 4px;z-index:3;flex-wrap:wrap;white-space:normal;}
+@media(max-width:700px){#kp .telex-guide{position:relative;inset:auto;order:1;margin:1px 0 0;}}
+@media(max-width:700px){#kp .kb{gap:2px;--hand-pad:22px;padding-bottom:4px}#kp .kr{gap:2px}#kp .k{font-size:12px}#kp .k.m{font-size:9px}#hs .hand-body{stroke-width:1}#hs .hand-nail,#hs .hand-joints{stroke-width:.7}#hs .hand-active-edge{stroke-width:1.5}}
 </style>
 <style id="welcome-v6-style">
 /* Màn hình vào chơi — giao diện riêng, không ảnh hưởng bộ luyện gõ. */
@@ -312,6 +314,7 @@ R.forEach(r=>{const d=document.createElement('div');d.className='kr';r.forEach(i
  if(typeof it=='string'){k.className='k'+('fj'.includes(it)?' b':'')+(/^[a-z]$/i.test(it)?' letter':'');k.innerHTML=RS[it]?'<s>'+RS[it]+'</s><i>'+it+'</i>':it;id=it;k.style.setProperty('--c',FING[FM[it]][1])}
  else{k.className='k'+(it[2]==' '?'':' m');k.textContent=it[0];k.style.flexGrow=it[1];id=it[2];if(id==' ')k.style.setProperty('--c',FING[4][1])}
  if(id)KE[id]=k;d.append(k)});$('#kb').append(d)})})();
+$('#kb').append(document.querySelector('#kp .telex-guide'));
 
 FING.forEach((f,i)=>{const d=document.createElement('div');d.className='fr';d.dataset.tip=f[0];d.style.setProperty('--c',f[1]);d.innerHTML='<div><span>'+f[0]+'</span><span id="fa'+i+'">100%</span></div><div class="fb"><i id="fb'+i+'"></i></div>';$('#fgs').append(d)});
 const HOME=['a','s','d','f',' ','j','k','l',';'];
