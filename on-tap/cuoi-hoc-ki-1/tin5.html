@@ -212,11 +212,23 @@ function qHTML(q,idx,total,tag,pre){
 
 // ---------- Kiểm tra thử ----------
 (function(){
- const items=D.test.map(t=>({...D.qs.find(q=>q.n===t.n),lv:t.lv}));
+ const base=D.test.map(t=>({...D.qs.find(q=>q.n===t.n),lv:t.lv}));
+ let items=base,TT=D.ttl,ver=1;
+ const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+ function newSet(){
+  ver++;
+  items=shuf(base).map(q=>{
+   const fixed=q.o.some(o=>o.i)||q.o.some(o=>o.t&&/Cả A và B|Không có phương án|Tất cả/.test(o.t));
+   if(fixed)return q;
+   const idx=shuf(q.o.map((_,i)=>i));
+   return {...q,o:idx.map(i=>q.o[i]),a:idx.indexOf(q.a)};
+  });
+  TT=shuf(D.ttl);
+ }
  const fmt=n=>String(Math.round(n*100)/100).replace('.',',');
  const T=$('#test'); let timer=null,left=0,pick={},info={},done=false;
  function intro(){
-  T.innerHTML='<div class="card"><h2>Kiểm tra thử · Tin học '+D.lop+'</h2><p>Bài gồm <b>'+items.length+' câu trắc nghiệm</b> ('+fmt(items.length*D.pt)+' điểm) và <b>'+D.ttl.length+' câu tự luận</b> ('+fmt(D.ttl.reduce((s,x)=>s+x.pts,0))+' điểm) gồm toàn bộ câu hỏi của đề cương, thời gian <b>'+D.time+' phút</b>. Trắc nghiệm được chấm ngay, tự luận có gợi ý trả lời để em đối chiếu và thầy/cô chấm.</p>'+
+  T.innerHTML='<div class="card"><h2>Kiểm tra thử · Tin học '+D.lop+'</h2><p>Bài gồm <b>'+items.length+' câu trắc nghiệm</b> ('+fmt(items.length*D.pt)+' điểm) và <b>'+TT.length+' câu tự luận</b> ('+fmt(TT.reduce((s,x)=>s+x.pts,0))+' điểm) gồm toàn bộ câu hỏi của đề cương, thời gian <b>'+D.time+' phút</b>. Trắc nghiệm được chấm ngay, tự luận có gợi ý trả lời để em đối chiếu và thầy/cô chấm.</p>'+
   '<label>Họ và tên</label><input type="text" id="hn" placeholder="Nhập họ và tên">'+
   '<label>Lớp</label><input type="text" id="lp" placeholder="Ví dụ: '+D.lop+'A">'+
   '<button class="btn" id="go">Bắt đầu làm bài</button></div>';
@@ -228,9 +240,9 @@ function qHTML(q,idx,total,tag,pre){
  }
  function start(){
   pick={};done=false;left=D.time*60;
-  T.innerHTML='<div id="bar"><span>'+esc(info.hn)+' · '+esc(info.lp)+'</span><span>⏱ <span id="tm"></span></span></div><div id="tq"></div><div id="cf"></div><div style="text-align:center;margin:10px 0 24px"><button class="btn" id="sub">Nộp bài</button></div>';
+  T.innerHTML='<div id="bar"><span>'+esc(info.hn)+' · '+esc(info.lp)+' · Đề '+ver+'</span><span>⏱ <span id="tm"></span></span></div><div id="tq"></div><div id="cf"></div><div style="text-align:center;margin:10px 0 24px"><button class="btn" id="sub">Nộp bài</button></div>';
   $('#tq').innerHTML=items.map((q,i)=>qHTML(q,i+1,items.length,'Câu '+(i+1)+'/'+items.length,'t')).join('');
-  $('#tq').innerHTML+=D.ttl.map((x,i)=>'<div class="card q tcard"><div class="tag">'+esc(D.bai[x.b])+' · Tự luận · '+fmt(x.pts)+' điểm</div><div class="qn" style="white-space:pre-line">Câu '+(items.length+i+1)+'. '+blankx(x)+'</div>'+(x.i?'<img class="stem" src="'+x.i+'" alt="">':'')+bank(x,false)+(hb(x.q)?'':'<textarea class="tla" rows="4" placeholder="Em viết câu trả lời vào đây..." style="width:100%;margin-top:8px;padding:10px;border:1.5px solid var(--bd);border-radius:10px;font:inherit"></textarea>')+'</div>').join('');
+  $('#tq').innerHTML+=TT.map((x,i)=>'<div class="card q tcard"><div class="tag">'+esc(D.bai[x.b])+' · Tự luận · '+fmt(x.pts)+' điểm</div><div class="qn" style="white-space:pre-line">Câu '+(items.length+i+1)+'. '+blankx(x)+'</div>'+(x.i?'<img class="stem" src="'+x.i+'" alt="">':'')+bank(x,false)+(hb(x.q)?'':'<textarea class="tla" rows="4" placeholder="Em viết câu trả lời vào đây..." style="width:100%;margin-top:8px;padding:10px;border:1.5px solid var(--bd);border-radius:10px;font:inherit"></textarea>')+'</div>').join('');
   document.querySelectorAll('.tcard').forEach(initDnd);
   items.forEach(q=>{
    const el=document.getElementById('t'+q.n);
@@ -257,21 +269,21 @@ function qHTML(q,idx,total,tag,pre){
  }
  function finish(auto){
   if(done)return;done=true;clearInterval(timer);window.unlockAns=true;window.reQuiz();
-  let atp=0,autoMax=0;const tla=[...document.querySelectorAll('.tcard')].map((c,i)=>{const x=D.ttl[i];if(x.wb){const g=ddGrade(c,x,false);autoMax+=x.pts;atp+=x.pts*g.c/g.n;c.dataset.lock=1;return g.v.some(v=>v)?g.v.map((v,k)=>'('+(k+1)+') '+(v||'…')+(g.res[k]?' ✓':' ✗')).join('     '):''}const f=[...c.querySelectorAll('input.fill')];if(f.length){return f.some(i=>i.value.trim())?f.map((i,k)=>'('+(k+1)+') '+(i.value.trim()||'…')).join('     '):''}const a=c.querySelector('.tla');return a?a.value.trim():''});atp=Math.round(atp*100)/100;
+  let atp=0,autoMax=0;const tla=[...document.querySelectorAll('.tcard')].map((c,i)=>{const x=TT[i];if(x.wb){const g=ddGrade(c,x,false);autoMax+=x.pts;atp+=x.pts*g.c/g.n;c.dataset.lock=1;return g.v.some(v=>v)?g.v.map((v,k)=>'('+(k+1)+') '+(v||'…')+(g.res[k]?' ✓':' ✗')).join('     '):''}const f=[...c.querySelectorAll('input.fill')];if(f.length){return f.some(i=>i.value.trim())?f.map((i,k)=>'('+(k+1)+') '+(i.value.trim()||'…')).join('     '):''}const a=c.querySelector('.tla');return a?a.value.trim():''});atp=Math.round(atp*100)/100;
   let ok=0;items.forEach(q=>{if(pick[q.n]===q.a)ok++});
-  const sc=Math.round(ok*D.pt*100)/100, tmax=D.ttl.reduce((s,x)=>s+x.pts,0);
+  const sc=Math.round(ok*D.pt*100)/100, tmax=TT.reduce((s,x)=>s+x.pts,0);
   const used=D.time*60-Math.max(left,0);
-  let h='<div class="card res"><div>'+(auto?'Hết giờ! ':'')+esc(info.hn)+' · '+esc(info.lp)+'</div><div class="sc">'+fmt(sc)+'/'+fmt(items.length*D.pt)+'</div><div>Điểm trắc nghiệm · đúng <b>'+ok+'/'+items.length+'</b> câu</div><div style="margin-top:6px">'+(autoMax?'Tự luận kéo thả (chấm tự động): <b>'+fmt(atp)+'/'+fmt(autoMax)+'</b> điểm. ':'')+(tmax-autoMax>0?'Tự luận còn lại: tối đa <b>'+fmt(tmax-autoMax)+'</b> điểm, em đối chiếu gợi ý bên dưới, thầy/cô sẽ chấm.':'Em xem lại bài làm và gợi ý bên dưới nhé.')+'</div><div style="font-size:14px;margin-top:6px">Đáp án các câu còn lại ở tab Trắc nghiệm đã được mở.</div><div id="sv" style="color:#6b7280;font-size:14px;margin-top:6px"></div><div style="margin-top:12px"><button class="btn" id="again">Làm lại</button> <button class="btn gh" id="back">Về trang chủ</button></div></div>';
+  let h='<div class="card res"><div>'+(auto?'Hết giờ! ':'')+esc(info.hn)+' · '+esc(info.lp)+'</div><div class="sc">'+fmt(sc)+'/'+fmt(items.length*D.pt)+'</div><div>Điểm trắc nghiệm · đúng <b>'+ok+'/'+items.length+'</b> câu</div><div style="margin-top:6px">'+(autoMax?'Tự luận kéo thả (chấm tự động): <b>'+fmt(atp)+'/'+fmt(autoMax)+'</b> điểm. ':'')+(tmax-autoMax>0?'Tự luận còn lại: tối đa <b>'+fmt(tmax-autoMax)+'</b> điểm, em đối chiếu gợi ý bên dưới, thầy/cô sẽ chấm.':'Em xem lại bài làm và gợi ý bên dưới nhé.')+'</div><div style="font-size:14px;margin-top:6px">Đáp án các câu còn lại ở tab Trắc nghiệm đã được mở.</div><div id="sv" style="color:#6b7280;font-size:14px;margin-top:6px"></div><div style="margin-top:12px"><button class="btn" id="newq">Làm đề mới</button> <button class="btn gh" id="again">Làm lại đề này</button> <button class="btn gh" id="back">Về trang chủ</button></div></div>';
   h+=items.map((q,i)=>{
    const p=pick[q.n];
    const opts=q.o.map((_,j)=>optHTML(q,j,j===q.a?'ok':(j===p?'no':''))).join('');
    return '<div class="card q"><div class="tag">'+esc(D.bai[q.b])+(q.lv?' · '+q.lv:'')+'</div><div class="qn">Câu '+(i+1)+'. '+esc(q.q)+'</div>'+(q.i?'<img class="stem" src="'+q.i+'" alt="">':'')+opts+
     '<div class="rv '+(p===q.a?'ok':'no')+'">'+(p===undefined?'Em chưa chọn đáp án. Đáp án đúng là '+L[q.a]+'.':p===q.a?'Đúng rồi!':'Sai. Em chọn '+L[p]+', đáp án đúng là '+L[q.a]+'.')+'</div><div class="ex">Giải thích: '+esc(q.e)+'</div></div>';
   }).join('');
-  h+=D.ttl.map((x,i)=>'<div class="card q"><div class="tag">'+esc(D.bai[x.b])+' · Tự luận · '+fmt(x.pts)+' điểm</div><div class="qn" style="white-space:pre-line">Câu '+(items.length+i+1)+'. '+esc(x.q)+'</div>'+(x.i?'<img class="stem" src="'+x.i+'" alt="">':'')+'<div style="margin-top:8px"><b>Bài làm của em:</b><div style="white-space:pre-line;background:#f9fafb;border:1px solid var(--bd);border-radius:10px;padding:8px 12px;margin-top:4px">'+(tla[i]?esc(tla[i]):'<i>Em chưa làm câu này.</i>')+'</div></div><div style="margin-top:10px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:10px;padding:10px 14px"><b>Gợi ý trả lời:</b><ul style="margin:6px 0 0;padding-left:20px">'+x.g.map(l=>'<li>'+esc(l)+'</li>').join('')+'</ul></div></div>').join('');
+  h+=TT.map((x,i)=>'<div class="card q"><div class="tag">'+esc(D.bai[x.b])+' · Tự luận · '+fmt(x.pts)+' điểm</div><div class="qn" style="white-space:pre-line">Câu '+(items.length+i+1)+'. '+esc(x.q)+'</div>'+(x.i?'<img class="stem" src="'+x.i+'" alt="">':'')+'<div style="margin-top:8px"><b>Bài làm của em:</b><div style="white-space:pre-line;background:#f9fafb;border:1px solid var(--bd);border-radius:10px;padding:8px 12px;margin-top:4px">'+(tla[i]?esc(tla[i]):'<i>Em chưa làm câu này.</i>')+'</div></div><div style="margin-top:10px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:10px;padding:10px 14px"><b>Gợi ý trả lời:</b><ul style="margin:6px 0 0;padding-left:20px">'+x.g.map(l=>'<li>'+esc(l)+'</li>').join('')+'</ul></div></div>').join('');
   T.innerHTML=h;window.scrollTo(0,0);
-  $('#again').onclick=start;$('#back').onclick=()=>{intro();go('home')};
-  save({hoten:info.hn,lop:info.lp,mon:'Tin học '+D.lop,dung:ok,tong:items.length,diem_tracnghiem:sc,diem_tuluan_tudong:atp,diem_tuluan_toida:tmax-autoMax,tuluan:tla,thoigian:Math.round(used/60*10)/10});
+  $('#again').onclick=start;$('#newq').onclick=()=>{newSet();start()};$('#back').onclick=()=>{intro();go('home')};
+  save({hoten:info.hn,lop:info.lp,mon:'Tin học '+D.lop,de:ver,dung:ok,tong:items.length,diem_tracnghiem:sc,diem_tuluan_tudong:atp,diem_tuluan_toida:tmax-autoMax,tuluan:tla,thoigian:Math.round(used/60*10)/10});
  }
  function save(d){
   const e=$('#sv');if(!SHEET_URL)return;
